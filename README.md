@@ -11,6 +11,7 @@ made while building and repairing the modules.
 | 245/246 Sequential Voltage Source | [`modules/buchla-246-sequential-voltage-source`](modules/buchla-246-sequential-voltage-source/) |
 | 296 Programmable Spectral Processor (SAModular 296s) | [`modules/buchla-296-spectral-processor`](modules/buchla-296-spectral-processor/) |
 | 258 Dual Oscillator | [`modules/buchla-258-dual-oscillator`](modules/buchla-258-dual-oscillator/) |
+| 259 Complex Waveform Generator | [`modules/buchla-259-complex-waveform-generator`](modules/buchla-259-complex-waveform-generator/) |
 
 Each module folder is self-contained (`schematics/`, `docs/`, plus `scans/`, `simulation/` or `analysis/`) and has its own README.
 

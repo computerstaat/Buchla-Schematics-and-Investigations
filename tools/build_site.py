@@ -7,7 +7,7 @@ def page(path, title, body, depth, cur=''):
     up = '../' * depth
     nav = [('Home', up + 'index.html', 'home'), ('246 schematics', up + 'modules/buchla-246-sequential-voltage-source/index.html', '246'),
            ('246 documents', up + 'modules/buchla-246-sequential-voltage-source/docs.html', '246d'), ('296 schematics', up + 'modules/buchla-296-spectral-processor/index.html', '296'),
-           ('296 documents', up + 'modules/buchla-296-spectral-processor/docs.html', '296d'), ('258 oscillator', up + 'modules/buchla-258-dual-oscillator/index.html', '258')]
+           ('296 documents', up + 'modules/buchla-296-spectral-processor/docs.html', '296d'), ('258 oscillator', up + 'modules/buchla-258-dual-oscillator/index.html', '258'), ('259 complex wave', up + 'modules/buchla-259-complex-waveform-generator/index.html', '259')]
     navh = ''.join(f'<a href="{h}"{" aria-current=page" if k == cur else ""}>{E(n)}</a>' for n, h, k in nav)
     doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,6 +44,9 @@ made while building and repairing the modules. Each schematic can be zoomed and 
 <p>SAModular 296s build: seven-sheet schematic set, how-it-works document with filter and window calculations, calibration and bench record.</p></div></a>
 <a class="card" href="modules/buchla-258-dual-oscillator/index.html"><img src="modules/buchla-258-dual-oscillator/schematics/258_oscillator_full.svg" alt="258 oscillator schematic"><div><b>258 Dual Oscillator</b>
 <p>B2580C complete redraw, how-it-works with expo and core calculations, core simulation, calibration and EMS 258C mapping.</p></div></a>
+
+<a class="card" href="modules/buchla-259-complex-waveform-generator/index.html"><img src="modules/buchla-259-complex-waveform-generator/schematics/259_sheet3_symmetry_timbre.svg" alt="259 schematic"><div><b>259 Complex Waveform Generator</b>
+<p>B2590-1A to 4A complete redraws (4 sheets), how-it-works covering both oscillators, symmetry, the five-stage timbre folder, order and modulator, plus a folder simulation.</p></div></a>
 </div>
 <h3>Conventions</h3>
 <p class="lede">Original designators are kept on every redraw. Clone (modern PCB) part numbers are given in the title blocks and documents.
@@ -112,3 +115,12 @@ g258 = [('Schematic', [('osc', 'schematics/258_oscillator_full.svg', '258 oscill
         ('Simulation', [('core', 'simulation/core_waveforms.png', 'Core waveforms', 'triangle, threshold, square', 'Simulated triangle core at 100 µA expo current.'),
                         ('fi', 'simulation/f_vs_I.png', 'Frequency vs current', '18 Hz per µA', 'The core is linear; the expo converter provides the exponential law.')])]
 page('modules/buchla-258-dual-oscillator/index.html', 'Buchla 258 schematic', viewer(g258, [('Schematic PDF (11×17)', 'schematics/258_Full_Schematic.pdf'), ('How it works (PDF)', 'docs/258_How_It_Works.pdf'), ('Simulation code', 'simulation/core258.py')]), 2, '258')
+
+g259 = [('Schematics', [('s1', 'schematics/259_sheet1_modulation_oscillator.svg', 'Sheet 1 · Modulation oscillator', 'B2590-1A redraw', 'Expo Q1, core, waveform select, auto-tune logic.'),
+                        ('s2', 'schematics/259_sheet2_principal_oscillator.svg', 'Sheet 2 · Principal oscillator', 'B2590-2A redraw', 'Expo Q5, core, linear FM / index vactrol, sine shaper.'),
+                        ('s3', 'schematics/259_sheet3_symmetry_timbre.svg', 'Sheet 3 · Symmetry + timbre', 'B2590-3A redraw', 'Symmetry servo, timbre vactrols, IC36–40 wavefolder, ±6 V.'),
+                        ('s4', 'schematics/259_sheet4_order_modulator.svg', 'Sheet 4 · Order + modulator', 'B2590-4A redraw', 'Order crossfade (vactrols E/F), a.m. and index (G/H), final out.')]),
+        ('Original scans', [('o%d' % i, 'scans/' + f, 'Original sheet %d' % i, 'Buchla B2590-%dA, rev 11/78' % i, 'Scan rotated upright.') for i, f in enumerate(['B2590-1A_modulation_oscillator.png', 'B2590-2A_principal_oscillator.png', 'B2590-3A_symmetry_timbre.png', 'B2590-4A_order_modulator.png'], 1)]),
+        ('Simulation', [('ft', 'simulation/fold_transfer.png', 'Folder transfer curve', 'fold259.py', 'Five alternating breakpoints at 0.58, 1.74, 2.89, 3.94, 5.28 V.'),
+                        ('fw', 'simulation/fold_waves.png', 'Folder waveforms', 'fold259.py', 'Sine at 1, 3 and 6 V peak on the fold bus.')])]
+page('modules/buchla-259-complex-waveform-generator/index.html', 'Buchla 259 schematics', viewer(g259, [('Schematic PDF (4 sheets)', 'schematics/259_Full_Schematic.pdf'), ('How it works (PDF)', 'docs/259_How_It_Works.pdf'), ('Folder simulation', 'simulation/fold259.py')]), 2, '259')
