@@ -2,7 +2,7 @@
 
 Clean, complete redraws of original Buchla & Associates schematics, with theory of operation, clone PCB mapping and bench-debug records.
 
-**Browse online:** https://computerstaat.github.io/buchla-documentation/ (GitHub Pages)
+**Browse online:** https://computerstaat.github.io/Buchla-Schematics-and-Investigations/ (GitHub Pages)
 
 | Module | Contents |
 |---|---|
