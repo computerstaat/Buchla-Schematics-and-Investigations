@@ -5,8 +5,9 @@ E = html.escape
 
 def page(path, title, body, depth, cur=''):
     up = '../' * depth
-    nav = [('Home', up + 'index.html', 'home'), ('246 schematics', up + '246/index.html', '246'),
-           ('246 documents', up + '246/docs.html', '246d'), ('296 schematics', up + '296/index.html', '296')]
+    nav = [('Home', up + 'index.html', 'home'), ('246 schematics', up + 'modules/buchla-246-sequential-voltage-source/index.html', '246'),
+           ('246 documents', up + 'modules/buchla-246-sequential-voltage-source/docs.html', '246d'), ('296 schematics', up + 'modules/buchla-296-spectral-processor/index.html', '296'),
+           ('296 documents', up + 'modules/buchla-296-spectral-processor/docs.html', '296d')]
     navh = ''.join(f'<a href="{h}"{" aria-current=page" if k == cur else ""}>{E(n)}</a>' for n, h, k in nav)
     doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,17 +31,17 @@ def viewer(groups, dl):
     return f'''<div class="viewer"><aside class="side">{side}</aside>
 <div class="stage"><div class="tools"><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button>
 <button id="fit">Fit</button><a id="open" href="{E(first)}" target="_blank" rel="noopener">Open</a></div>
-<img alt="" draggable="false"><div class="cap"></div></div></div><script src="../assets/viewer.js"></script>'''
+<img alt="" draggable="false"><div class="cap"></div></div></div><script src="../../assets/viewer.js"></script>'''
 
 # ---------- home ----------
 home = '''<main class="wrap"><h2>Buchla module documentation</h2>
 <p class="lede">Clean, complete redraws of original Buchla & Associates schematics, with theory of operation, clone PCB mapping and bench-debug records,
 made while building and repairing the modules. Each schematic can be zoomed and panned in the browser or downloaded as PDF.</p>
 <div class="cards">
-<a class="card" href="246/index.html"><img src="246/schematics/246_pulser_full.svg" alt="246 pulser schematic"><div><b>245/246 Sequential Voltage Source</b>
+<a class="card" href="modules/buchla-246-sequential-voltage-source/index.html"><img src="modules/buchla-246-sequential-voltage-source/schematics/246_pulser_full.svg" alt="246 pulser schematic"><div><b>245/246 Sequential Voltage Source</b>
 <p>Pulser (B2460-2A) and sequencer (B2460-1A): full redraws, how-it-works documents, simulation, and the pulser debug record.</p></div></a>
-<a class="card" href="296/index.html"><img src="296/sheets/sheet1.svg" alt="296 filter card schematic"><div><b>296 Programmable Spectral Processor</b>
-<p>SAModular 296s build: seven-sheet schematic set covering the filter cards, per-band values, control cards, main board and trimmer map.</p></div></a>
+<a class="card" href="modules/buchla-296-spectral-processor/index.html"><img src="modules/buchla-296-spectral-processor/schematics/sheet1.svg" alt="296 filter card schematic"><div><b>296 Programmable Spectral Processor</b>
+<p>SAModular 296s build: seven-sheet schematic set, how-it-works document with filter and window calculations, calibration and bench record.</p></div></a>
 </div>
 <h3>Conventions</h3>
 <p class="lede">Original designators are kept on every redraw. Clone (modern PCB) part numbers are given in the title blocks and documents.
@@ -59,7 +60,7 @@ g246 = [('Full schematics', [
 dl246 = [('Full schematics PDF (2 sheets, 11×17)', 'schematics/246_Full_Schematic.pdf'),
          ('Pulser: how it works (PDF)', 'docs/246_Pulser_How_It_Works.pdf'),
          ('Sequencer: how it works (PDF)', 'docs/246_Sequencer_How_It_Works.pdf'), ('All documents', 'docs.html')]
-page('246/index.html', 'Buchla 245/246 schematics', viewer(g246, dl246), 1, '246')
+page('modules/buchla-246-sequential-voltage-source/index.html', 'Buchla 245/246 schematics', viewer(g246, dl246), 2, '246')
 
 # ---------- 246 docs ----------
 docs = f'''<main class="wrap"><h2>245/246 documents</h2>
@@ -76,13 +77,30 @@ docs = f'''<main class="wrap"><h2>245/246 documents</h2>
 <p class="lede">Symptom: no pulse. Root cause: a solder bridge on PCB1 header PLD1 between pin 1 (expo base) and the pin below it, holding the expo base at ≈9 V so the timing capacitor never drained.
 The full debug record is in section 10 of the pulser how-it-works PDF.</p></main>
 <footer>Readings are against 0 V at the PCB2 power header.</footer>'''
-page('246/docs.html', 'Buchla 245/246 documents', docs, 1, '246d')
+page('modules/buchla-246-sequential-voltage-source/docs.html', 'Buchla 245/246 documents', docs, 2, '246d')
 
 # ---------- 296 viewer ----------
 t296 = [('0', 'Overview', 'signal flow, conventions, status'), ('1', 'Filter card', 'dual band, 8 identical cards'),
         ('2', 'Per-band values', 'all 16 bands + tuning targets'), ('3', 'Card 4', 'program CV generator, comb & atten'),
         ('4', 'Card 7', 'input drivers, LED drivers, programmed outs'), ('5', 'Main board', 'power entry, slot pin map, panel I/O'),
         ('6', 'Trimmer map', 'calibration, as the cards stand')]
-g296 = [('Schematic set (Rev 2, final)', [(f'sheet{n}', f'sheets/sheet{n}.svg', f'Sheet {n} · {a}', b, f'296s schematic set, sheet {n}: {a} ({b}).') for n, a, b in t296])]
-page('296/index.html', 'Buchla 296 schematics', viewer(g296, [('Schematic set PDF (7 sheets)', '296s_schematic_set.pdf')]), 1, '296')
+g296 = [('Schematic set (Rev 2, final)', [(f'sheet{n}', f'schematics/sheet{n}.svg', f'Sheet {n} · {a}', b, f'296s schematic set, sheet {n}: {a} ({b}).') for n, a, b in t296]),
+        ('Analysis', [('bands', 'analysis/band_responses.png', 'Band responses', 'calculated from sheet 2', 'Bands 2–16, three MFB stages each, trims at the tuning-chart targets.'),
+                      ('oneband', 'analysis/one_band.png', 'One band, three stages', '1 kHz band', 'How the three stagger-tuned stages add up.'),
+                      ('window', 'analysis/window_map.png', 'Program window', 'which bands open', 'Bands opened by PROG CV1 / CV2, from the sheet 2 thresholds.')])]
+page('modules/buchla-296-spectral-processor/index.html', 'Buchla 296 schematics', viewer(g296, [('Schematic set PDF (7 sheets)', 'schematics/296s_schematic_set.pdf'), ('How it works (PDF)', 'docs/296_How_It_Works.pdf'), ('All documents', 'docs.html')]), 2, '296')
+d296 = '''<main class="wrap"><h2>296 documents</h2>
+<p class="lede">SAModular 296s build: schematics, theory of operation with calculations, calibration and the bench record.</p>
+<div class="doclist">
+<a href="schematics/296s_schematic_set.pdf"><b>Schematic set, Rev 2 (final)</b><span>PDF · 7 sheets</span></a>
+<a href="docs/296_How_It_Works.pdf"><b>How it works</b><span>PDF · 14 pages</span></a>
+<a href="analysis/analysis_296.py"><b>Filter and program-window calculations</b><span>Python</span></a>
+<a href="analysis/band_table.json"><b>Calculated trim settings, Q and gain per stage</b><span>JSON</span></a>
+</div>
+<h3>Findings from the calculations</h3>
+<p class="lede">All 45 filter trimmers land mid-travel (177–666 Ω of 1k) at their tuning-chart frequencies, so the sheet 2 values and the tuning chart agree.
+The card 4 program CV generator does not add up as drawn (PROG CV1 + CV2 would be constant at about 8.7 V, so no band would open): one connection on sheet 3,
+the comparator sense or D4 needs verifying on the board. This matches the open fault "Frequency and Width have no effect". Details in section 6 of the PDF.</p></main>
+<footer>Calculations use ideal op-amps and nominal values.</footer>'''
+page('modules/buchla-296-spectral-processor/docs.html', 'Buchla 296 documents', d296, 2, '296d')
 print('ok')

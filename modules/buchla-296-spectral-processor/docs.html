@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buchla 296 documents</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@700&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css"></head><body>
+<header class="top"><span class="mark">BUCHLA&nbsp;DOCS</span><h1>Buchla 296 documents</h1><nav><a href="../../index.html">Home</a><a href="../../modules/buchla-246-sequential-voltage-source/index.html">246 schematics</a><a href="../../modules/buchla-246-sequential-voltage-source/docs.html">246 documents</a><a href="../../modules/buchla-296-spectral-processor/index.html">296 schematics</a><a href="../../modules/buchla-296-spectral-processor/docs.html" aria-current=page>296 documents</a></nav></header>
+<main class="wrap"><h2>296 documents</h2>
+<p class="lede">SAModular 296s build: schematics, theory of operation with calculations, calibration and the bench record.</p>
+<div class="doclist">
+<a href="schematics/296s_schematic_set.pdf"><b>Schematic set, Rev 2 (final)</b><span>PDF · 7 sheets</span></a>
+<a href="docs/296_How_It_Works.pdf"><b>How it works</b><span>PDF · 14 pages</span></a>
+<a href="analysis/analysis_296.py"><b>Filter and program-window calculations</b><span>Python</span></a>
+<a href="analysis/band_table.json"><b>Calculated trim settings, Q and gain per stage</b><span>JSON</span></a>
+</div>
+<h3>Findings from the calculations</h3>
+<p class="lede">All 45 filter trimmers land mid-travel (177–666 Ω of 1k) at their tuning-chart frequencies, so the sheet 2 values and the tuning chart agree.
+The card 4 program CV generator does not add up as drawn (PROG CV1 + CV2 would be constant at about 8.7 V, so no band would open): one connection on sheet 3,
+the comparator sense or D4 needs verifying on the board. This matches the open fault "Frequency and Width have no effect". Details in section 6 of the PDF.</p></main>
+<footer>Calculations use ideal op-amps and nominal values.</footer></body></html>
