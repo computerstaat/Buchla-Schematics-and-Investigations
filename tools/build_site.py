@@ -7,7 +7,7 @@ def page(path, title, body, depth, cur=''):
     up = '../' * depth
     nav = [('Home', up + 'index.html', 'home'), ('246 schematics', up + 'modules/buchla-246-sequential-voltage-source/index.html', '246'),
            ('246 documents', up + 'modules/buchla-246-sequential-voltage-source/docs.html', '246d'), ('296 schematics', up + 'modules/buchla-296-spectral-processor/index.html', '296'),
-           ('296 documents', up + 'modules/buchla-296-spectral-processor/docs.html', '296d')]
+           ('296 documents', up + 'modules/buchla-296-spectral-processor/docs.html', '296d'), ('258 oscillator', up + 'modules/buchla-258-dual-oscillator/index.html', '258')]
     navh = ''.join(f'<a href="{h}"{" aria-current=page" if k == cur else ""}>{E(n)}</a>' for n, h, k in nav)
     doc = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,6 +42,8 @@ made while building and repairing the modules. Each schematic can be zoomed and 
 <p>Pulser (B2460-2A) and sequencer (B2460-1A): full redraws, how-it-works documents, simulation, and the pulser debug record.</p></div></a>
 <a class="card" href="modules/buchla-296-spectral-processor/index.html"><img src="modules/buchla-296-spectral-processor/schematics/sheet1.svg" alt="296 filter card schematic"><div><b>296 Programmable Spectral Processor</b>
 <p>SAModular 296s build: seven-sheet schematic set, how-it-works document with filter and window calculations, calibration and bench record.</p></div></a>
+<a class="card" href="modules/buchla-258-dual-oscillator/index.html"><img src="modules/buchla-258-dual-oscillator/schematics/258_oscillator_full.svg" alt="258 oscillator schematic"><div><b>258 Dual Oscillator</b>
+<p>B2580C complete redraw, how-it-works with expo and core calculations, core simulation, calibration and EMS 258C mapping.</p></div></a>
 </div>
 <h3>Conventions</h3>
 <p class="lede">Original designators are kept on every redraw. Clone (modern PCB) part numbers are given in the title blocks and documents.
@@ -104,3 +106,9 @@ the comparator sense or D4 needs verifying on the board. This matches the open f
 <footer>Calculations use ideal op-amps and nominal values.</footer>'''
 page('modules/buchla-296-spectral-processor/docs.html', 'Buchla 296 documents', d296, 2, '296d')
 print('ok')
+
+g258 = [('Schematic', [('osc', 'schematics/258_oscillator_full.svg', '258 oscillator', 'B2580C complete redraw', 'One oscillator channel (the 258 has two). Original designators; 258C mapping in the title block.'),
+                       ('scan', 'scans/B2580C_258_oscillator_9-3-73.jpg', 'Original scan', 'B2580C, 9-3-73', 'Buchla drawing, rotated upright (courtesy Magnus Danielson).')]),
+        ('Simulation', [('core', 'simulation/core_waveforms.png', 'Core waveforms', 'triangle, threshold, square', 'Simulated triangle core at 100 µA expo current.'),
+                        ('fi', 'simulation/f_vs_I.png', 'Frequency vs current', '18 Hz per µA', 'The core is linear; the expo converter provides the exponential law.')])]
+page('modules/buchla-258-dual-oscillator/index.html', 'Buchla 258 schematic', viewer(g258, [('Schematic PDF (11×17)', 'schematics/258_Full_Schematic.pdf'), ('How it works (PDF)', 'docs/258_How_It_Works.pdf'), ('Simulation code', 'simulation/core258.py')]), 2, '258')
