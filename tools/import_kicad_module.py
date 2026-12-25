@@ -32,7 +32,7 @@ for src in map(os.path.abspath, sys.argv[1:]):
 
     path = os.path.join(dst, 'README.md')
     head, body = open(path).read().split('\n', 1)
-    head = head.replace(f'{num} {num}', num)
+    head = head.replace(f'{num} Buchla {num}', num).replace(f'{num} {num}', num)
     note = SAFETY.get(num)
     body = f'\n**Browse:** {SITE}{name}/\n' + (f'\n> {note}\n' if note else '') + body
     open(path, 'w').write(head + '\n' + body)

@@ -30,6 +30,7 @@ on the sheet and a "NOT SURE" list. None have been measured on a real module. Re
 | 216 Keyboard | [`modules/buchla-216-keyboard`](modules/buchla-216-keyboard/) |
 | 217 Keyboard | [`modules/buchla-217-keyboard`](modules/buchla-217-keyboard/) |
 | 218 Keyboard | [`modules/buchla-218-keyboard`](modules/buchla-218-keyboard/) |
+| 227 System Interface | [`modules/buchla-227-system-interface`](modules/buchla-227-system-interface/) |
 | 230 Triple Envelope Detector (1970) | [`modules/buchla-230-triple-envelope-detector`](modules/buchla-230-triple-envelope-detector/) |
 | 230A Triple Envelope Follower (1974) | [`modules/buchla-230A-triple-envelope-follower`](modules/buchla-230A-triple-envelope-follower/) |
 | 232 Frequency Detector | [`modules/buchla-232-frequency-detector`](modules/buchla-232-frequency-detector/) |
