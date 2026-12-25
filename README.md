@@ -32,6 +32,7 @@ on the sheet and a "NOT SURE" list. None have been measured on a real module. Re
 | 230 Triple Envelope Detector (1970) | [`modules/buchla-230-triple-envelope-detector`](modules/buchla-230-triple-envelope-detector/) |
 | 230A Triple Envelope Follower (1974) | [`modules/buchla-230A-triple-envelope-follower`](modules/buchla-230A-triple-envelope-follower/) |
 | 232 Frequency Detector | [`modules/buchla-232-frequency-detector`](modules/buchla-232-frequency-detector/) |
+| 237 Keyboard | [`modules/buchla-237-keyboard`](modules/buchla-237-keyboard/) |
 | 242 Programmable Pulser | [`modules/buchla-242-programmable-pulser`](modules/buchla-242-programmable-pulser/) |
 | 256 Dual Control Voltage Adder | [`modules/buchla-256-dual-cv-adder`](modules/buchla-256-dual-cv-adder/) |
 | 257 Dual Control Voltage Processor | [`modules/buchla-257-dual-cv-processor`](modules/buchla-257-dual-cv-processor/) |
