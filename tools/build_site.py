@@ -45,7 +45,7 @@ for d, name, title, warn in kicad_modules():
     ls = lambda sub, *ext: sorted(f for f in os.listdir(os.path.join(d, sub)) if f.lower().endswith(ext))
     pro, = ls('kicad', '.kicad_pro')
     names = [t for _, t in json.load(open(os.path.join(d, 'kicad', pro)))['sheets']]
-    cap = ' '.join(warn) or 'Red ? marks: parts I am not sure about, listed on the same sheet.'
+    cap = ' '.join(warn) or 'Red ? marks: uncertain parts, listed on the same sheet.'
     groups = [('Schematic', [(f's{i}', 'schematics/' + f, t or title, f'Sheet {i + 1} of {len(names)}', cap)
                              for i, (f, t) in enumerate(zip(ls('schematics', '.svg'), names))])]
     scans = ls('scans', '.jpg', '.png', '.gif')
@@ -75,7 +75,7 @@ made while building and repairing the modules. Each schematic can be zoomed and 
 <p>B2590-1A to 4A complete redraws (4 sheets), how-it-works covering both oscillators, symmetry, the five-stage timbre folder, order and modulator, plus a folder simulation.</p></div></a>
 </div>
 <h3>200 series KiCad redraws</h3>
-<p class="lede">KiCad projects drawn from the original scans, each with an explanation and a simulation. Parts I am not sure about have a red ? on the sheet.
+<p class="lede">KiCad projects drawn from the original scans, each with an explanation and a simulation. Uncertain parts have a red ? on the sheet.
 None of these have been measured on a real module.</p>
 <div class="doclist">
 ''' + kicad_list + '''</div>
