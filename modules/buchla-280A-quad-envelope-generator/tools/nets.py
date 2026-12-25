@@ -1,0 +1,6 @@
+import re
+a='''R101 R102 IC1.3|R103 R104 IC2.3|R102 R103 IC5.6 R122|IC1.2 Q1.1 R107|IC1.6 R105|R105 Q1.2|R107 R109.1|IC2.2 Q2.1 R108|IC2.6 R106|R106 Q2.2|R108 R110.1|Q1.3 Q2.3 C101 IC3.3
+IC3.2 R111 R112 R113|IC3.6 R114|R114 D1.2|D1.1 R113 J1 IC4.2 Q3.2|IC4.3 R115 R116|IC4.6 R116 D101.1 C102|D101.2 R117|R117 R119 R120 IC5.2|C102 R118 D2.2|D2.1 J2|D3.2 J3|D3.1 R120|IC5.3 R121 R122|Q3.3 R123 Q4.2|Q3.1 R124 R125|Q4.3 R124 LA1.1'''.replace('\n','|').split('|')
+r=['R101 R109.2 R109.3 R111 R115 IC4.7','R104 R110.2 R110.3 C101 R112 R118 R119 R121 R125 LA1.2','R123 Q4.1 IC1.7 IC2.7 IC3.7 IC5.7','IC1.4 IC2.4 IC3.4 IC5.4','IC4.4']
+def ch(t,c): return re.sub(r'\b(IC|LA|[A-Z])(\d+)',lambda m:m[1]+str(int(m[2])+(3*c if m[1]=='J' else 200*c)),t)
+E='\n'.join([ch(t,c) for c in range(4) for t in a]+[' '.join(ch(t,c) for c in range(4)) for t in r])

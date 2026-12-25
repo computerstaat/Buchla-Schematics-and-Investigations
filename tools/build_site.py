@@ -1,5 +1,5 @@
 """Generates the static pages of buchla-documentation (GitHub Pages, no build step needed after this)."""
-import html, os
+import glob, html, json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
 
@@ -33,6 +33,32 @@ def viewer(groups, dl):
 <button id="fit">Fit</button><a id="open" href="{E(first)}" target="_blank" rel="noopener">Open</a></div>
 <img alt="" draggable="false"><div class="cap"></div></div></div><script src="../../assets/viewer.js"></script>'''
 
+# ---------- 200 series KiCad redraws: every modules/ folder with a kicad/ folder ----------
+def kicad_modules():
+    for d in sorted(glob.glob(os.path.join(ROOT, 'modules', '*', 'kicad'))):
+        d = os.path.dirname(d)
+        lines = open(os.path.join(d, 'README.md')).read().split('\n')
+        yield d, os.path.basename(d), lines[0][len('# Buchla '):], [l[2:].replace('**', '') for l in lines if l.startswith('> ')]
+
+for d, name, title, warn in kicad_modules():
+    num = name.split('-')[1]
+    ls = lambda sub, *ext: sorted(f for f in os.listdir(os.path.join(d, sub)) if f.lower().endswith(ext))
+    pro, = ls('kicad', '.kicad_pro')
+    names = [t for _, t in json.load(open(os.path.join(d, 'kicad', pro)))['sheets']]
+    cap = ' '.join(warn) or 'Red ? marks: parts I am not sure about, listed on the same sheet.'
+    groups = [('Schematic', [(f's{i}', 'schematics/' + f, t or title, f'Sheet {i + 1} of {len(names)}', cap)
+                             for i, (f, t) in enumerate(zip(ls('schematics', '.svg'), names))])]
+    scans = ls('scans', '.jpg', '.png', '.gif')
+    if scans: groups.append(('Original scans', [(f'o{i}', 'scans/' + f, f'Original {i}', f, 'Original Buchla drawing, via fluxmonkey.com.') for i, f in enumerate(scans, 1)]))
+    plots = ls('simulation', '.png')
+    if plots: groups.append(('Simulation', [(f'p{i}', 'simulation/' + f, f[:-4].replace('_', ' ').capitalize(), 'ngspice', 'Simulated from the KiCad netlist. Not measured on a real module.') for i, f in enumerate(plots, 1)]))
+    dl = [('Schematic PDF', f'schematics/{num}_Full_Schematic.pdf'), ('How it works (PDF)', f'docs/{num}_How_It_Works.pdf'),
+          ('KiCad files (GitHub)', f'https://github.com/computerstaat/Buchla-Schematics-and-Investigations/tree/main/modules/{name}/kicad')]
+    dl += [(f'Original scan: {f}', 'scans/' + f) for f in ls('scans', '.pdf')]
+    page(f'modules/{name}/index.html', f'Buchla {title}', viewer(groups, dl), 2)
+kicad_list = ''.join(f'<a href="modules/{n}/index.html"><b>{E(t)}</b><span>{len(glob.glob(d + "/schematics/*.svg"))} sheets</span></a>\n'.replace('>1 sheets<', '>1 sheet<')
+                     for d, n, t, _ in kicad_modules())
+
 # ---------- home ----------
 home = '''<main class="wrap"><h2>Buchla module documentation</h2>
 <p class="lede">Clean, complete redraws of original Buchla & Associates schematics, with theory of operation, clone PCB mapping and bench-debug records,
@@ -48,10 +74,15 @@ made while building and repairing the modules. Each schematic can be zoomed and 
 <a class="card" href="modules/buchla-259-complex-waveform-generator/index.html"><img src="modules/buchla-259-complex-waveform-generator/schematics/259_sheet3_symmetry_timbre.svg" alt="259 schematic"><div><b>259 Complex Waveform Generator</b>
 <p>B2590-1A to 4A complete redraws (4 sheets), how-it-works covering both oscillators, symmetry, the five-stage timbre folder, order and modulator, plus a folder simulation.</p></div></a>
 </div>
+<h3>200 series KiCad redraws</h3>
+<p class="lede">KiCad projects drawn from the original scans, each with an explanation and a simulation. Parts I am not sure about have a red ? on the sheet.
+None of these have been measured on a real module.</p>
+<div class="doclist">
+''' + kicad_list + '''</div>
 <h3>Conventions</h3>
 <p class="lede">Original designators are kept on every redraw. Clone (modern PCB) part numbers are given in the title blocks and documents.
 Red flags are named nets: the same name means connected. Sections marked "inferred" or "verify" were not traced pin-by-pin.</p></main>
-<footer>Redraws for study, building and repair. Original designs © Buchla & Associates. Source scans: Dave Brown (modularsynthesis.com).</footer>'''
+<footer>Redraws for study, building and repair. Original designs © Buchla & Associates. Source scans: Dave Brown (modularsynthesis.com) and fluxmonkey.com.</footer>'''
 page('index.html', 'Buchla module documentation', home, 0, 'home')
 
 # ---------- 246 viewer ----------

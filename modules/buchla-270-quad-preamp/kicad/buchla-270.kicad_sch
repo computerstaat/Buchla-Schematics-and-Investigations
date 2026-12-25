@@ -1,0 +1,14 @@
+(kicad_sch (version 20230121) (generator eeschema)
+(uuid 7783d9f3-84e5-5420-8b75-cbffc48ca0ab)
+(paper "A4")
+(title_block (title "Buchla 270A Quad Preamp") (date "2026-12-24") (rev "1") (company "Redrawn from Buchla & Associates original") (comment 1 "Buchla drawing B2700A, 9-12-73") (comment 2 "Scan via fluxmonkey.com (courtesy of Dave Brown)"))
+(lib_symbols
+
+)
+(text "ALL SHEETS" (at 20.320 22.860 0) (effects (font (size 2 2) bold) (justify left bottom)) (uuid 3f9c245e-0d93-544f-9912-6541c6c67903))
+(sheet (at 20.320 33.020) (size 106.680 17.780) (stroke (width 0.15) (type solid)) (fill (color 255 255 225 1)) (uuid 2903403e-12a1-594b-b5b7-e1fb2f3e4cc9) (property "Sheetname" "Channels 1 and 2" (at 20.320 31.750 0) (effects (font (size 1.8 1.8) bold) (justify left bottom))) (property "Sheetfile" "ch12.kicad_sch" (at 20.320 52.070 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "buchla-270" (path "/7783d9f3-84e5-5420-8b75-cbffc48ca0ab" (page "2")))))
+(sheet (at 147.320 33.020) (size 106.680 17.780) (stroke (width 0.15) (type solid)) (fill (color 255 255 225 1)) (uuid 5e544617-0daf-5b78-9fbf-5ce68162577d) (property "Sheetname" "Channels 3 and 4" (at 147.320 31.750 0) (effects (font (size 1.8 1.8) bold) (justify left bottom))) (property "Sheetfile" "ch34.kicad_sch" (at 147.320 52.070 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "buchla-270" (path "/7783d9f3-84e5-5420-8b75-cbffc48ca0ab" (page "3")))))
+(sheet (at 20.320 68.580) (size 106.680 17.780) (stroke (width 0.15) (type solid)) (fill (color 255 255 225 1)) (uuid 4735efe6-989d-5724-b24d-56486982ecae) (property "Sheetname" "All output and supply" (at 20.320 67.310 0) (effects (font (size 1.8 1.8) bold) (justify left bottom))) (property "Sheetfile" "outputs.kicad_sch" (at 20.320 87.630 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "buchla-270" (path "/7783d9f3-84e5-5420-8b75-cbffc48ca0ab" (page "4")))))
+(text "NOTES\nThe original draws one channel \"x4\". R1 to R11 and C1 to C4 are channel 1; each further channel adds 11 to R and 4 to C.\nThat is the original's own count: it goes on with R45 and C17. J, S and L numbers are added.\nHandwritten changes on the scan (\"Dec 1, D.B.\") are used: R3 is 1.5M instead of 330k, C3 is 1 uF instead of 4.7 uF.\nThe original gives no IC pin numbers. The split of the two RC4136 between channels is a choice made here.\nIC3 is written \"LM 341\" on the original, which is not an op-amp. An LM741 is drawn instead.\n\"Q\" (quiet 0 V) and \"0 V\" are drawn as GND. T1 uses taps 2 and 4 (primary) and 6 and 7 (secondary) of the Microtran M1A." (at 20.320 111.760 0) (effects (font (size 1.6 1.6)) (justify left bottom)) (uuid dff0fad9-eaf8-58bb-9c87-c5b3bf6bffb7))
+(sheet_instances (path "/" (page "1")))
+)
