@@ -24,11 +24,13 @@ on the sheet and a "NOT SURE" list. None have been measured on a real module. Re
 | 205 Matrix Mixer | [`modules/buchla-205-matrix-mixer`](modules/buchla-205-matrix-mixer/) |
 | 206 Dual Mixer | [`modules/buchla-206-dual-mixer`](modules/buchla-206-dual-mixer/) |
 | 207 Mixer / Preamplifier | [`modules/buchla-207-mixer-preamp`](modules/buchla-207-mixer-preamp/) |
+| 208 Programmable Sound Source | [`modules/buchla-208-programmable-sound-source`](modules/buchla-208-programmable-sound-source/) |
 | 215A Power Supply | [`modules/buchla-215A-power-supply`](modules/buchla-215A-power-supply/) |
 | 215E Power Supply | [`modules/buchla-215E-power-supply`](modules/buchla-215E-power-supply/) |
 | 216 Keyboard | [`modules/buchla-216-keyboard`](modules/buchla-216-keyboard/) |
 | 217 Keyboard | [`modules/buchla-217-keyboard`](modules/buchla-217-keyboard/) |
 | 218 Keyboard | [`modules/buchla-218-keyboard`](modules/buchla-218-keyboard/) |
+| 227 System Interface | [`modules/buchla-227-system-interface`](modules/buchla-227-system-interface/) |
 | 230 Triple Envelope Detector (1970) | [`modules/buchla-230-triple-envelope-detector`](modules/buchla-230-triple-envelope-detector/) |
 | 230A Triple Envelope Follower (1974) | [`modules/buchla-230A-triple-envelope-follower`](modules/buchla-230A-triple-envelope-follower/) |
 | 232 Frequency Detector | [`modules/buchla-232-frequency-detector`](modules/buchla-232-frequency-detector/) |

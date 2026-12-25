@@ -1,5 +1,5 @@
 """Generates the static pages of buchla-documentation (GitHub Pages, no build step needed after this)."""
-import glob, html, json, os
+import glob, html, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
 
@@ -42,7 +42,7 @@ def kicad_modules():
 
 for d, name, title, warn in kicad_modules():
     num = name.split('-')[1]
-    ls = lambda sub, *ext: sorted(f for f in os.listdir(os.path.join(d, sub)) if f.lower().endswith(ext))
+    ls = lambda sub, *ext: sorted((f for f in os.listdir(os.path.join(d, sub)) if f.lower().endswith(ext)), key=lambda f: [int(p) if p.isdigit() else p for p in re.split(r'(\d+)', f)])
     pro, = ls('kicad', '.kicad_pro')
     names = [t for _, t in json.load(open(os.path.join(d, 'kicad', pro)))['sheets']]
     cap = ' '.join(warn) or 'Red ? marks: uncertain parts, listed on the same sheet.'
