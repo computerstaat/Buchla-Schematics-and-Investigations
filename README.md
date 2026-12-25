@@ -24,6 +24,7 @@ on the sheet and a "NOT SURE" list. None have been measured on a real module. Re
 | 205 Matrix Mixer | [`modules/buchla-205-matrix-mixer`](modules/buchla-205-matrix-mixer/) |
 | 206 Dual Mixer | [`modules/buchla-206-dual-mixer`](modules/buchla-206-dual-mixer/) |
 | 207 Mixer / Preamplifier | [`modules/buchla-207-mixer-preamp`](modules/buchla-207-mixer-preamp/) |
+| 208 Programmable Sound Source | [`modules/buchla-208-programmable-sound-source`](modules/buchla-208-programmable-sound-source/) |
 | 215A Power Supply | [`modules/buchla-215A-power-supply`](modules/buchla-215A-power-supply/) |
 | 215E Power Supply | [`modules/buchla-215E-power-supply`](modules/buchla-215E-power-supply/) |
 | 216 Keyboard | [`modules/buchla-216-keyboard`](modules/buchla-216-keyboard/) |
