@@ -1,0 +1,1821 @@
+(kicad_sch (version 20230121) (generator eeschema)
+(uuid c13eb276-d9ea-5cf9-b30c-d38d214b29e1)
+(paper "User" 420 380)
+(title_block (title "Buchla 237 Keyboard: presets 4 to 6") (date "2026-12-25") (rev "1") (company "Redrawn from Buchla & Associates original") (comment 1 "Buchla drawing B2370-4, 10-30-71") (comment 2 "Scan via fluxmonkey.com"))
+(lib_symbols
+(symbol "Switch:SW_SPST"
+    (pin_names
+      (offset 0) hide)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "SW"
+      (at 0 3.175 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "SW_SPST"
+      (at 0 -2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "switch lever"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Single Pole Single Throw (SPST) switch"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "SW_SPST_0_0"
+      (circle
+        (center -2.032 0)
+        (radius 0.508)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -1.524 0.254)
+          (xy 1.524 1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 2.032 0)
+        (radius 0.508)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "SW_SPST_1_1"
+      (pin passive line
+        (at -5.08 0 0)
+        (length 2.54)
+        (name "A"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 5.08 0 180)
+        (length 2.54)
+        (name "B"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+(symbol "Device:C"
+    (pin_numbers hide)
+    (pin_names
+      (offset 0.254))
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "C"
+      (at 0.635 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "C"
+      (at 0.635 -2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 0.9652 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "cap capacitor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Unpolarized capacitor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "C_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "C_0_1"
+      (polyline
+        (pts
+          (xy -2.032 -0.762)
+          (xy 2.032 -0.762))
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy -2.032 0.762)
+          (xy 2.032 0.762))
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "C_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 2.794)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 2.794)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+(symbol "power:GND"
+    (power)
+    (pin_names
+      (offset 0))
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "#PWR"
+      (at 0 -6.35 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 0 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "global power"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "GND_0_1"
+      (polyline
+        (pts
+          (xy 0 0)
+          (xy 0 -1.27)
+          (xy 1.27 -1.27)
+          (xy 0 -2.54)
+          (xy -1.27 -1.27)
+          (xy 0 -1.27))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "GND_1_1"
+      (pin power_in line
+        (at 0 0 270)
+        (length 0) hide
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+(symbol "Device:R_US"
+    (pin_numbers hide)
+    (pin_names
+      (offset 0))
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "R"
+      (at 2.54 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "R_US"
+      (at -2.54 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 1.016 -0.254 90)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "R res resistor"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Resistor, US symbol"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "R_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "R_US_0_1"
+      (polyline
+        (pts
+          (xy 0 -2.286)
+          (xy 0 -2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.286)
+          (xy 0 2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 -0.762)
+          (xy 1.016 -1.143)
+          (xy 0 -1.524)
+          (xy -1.016 -1.905)
+          (xy 0 -2.286))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 0.762)
+          (xy 1.016 0.381)
+          (xy 0 0)
+          (xy -1.016 -0.381)
+          (xy 0 -0.762))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.286)
+          (xy 1.016 1.905)
+          (xy 0 1.524)
+          (xy -1.016 1.143)
+          (xy 0 0.762))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "R_US_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 1.27)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+(symbol "Device:D"
+    (pin_numbers hide)
+    (pin_names
+      (offset 1.016) hide)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "D"
+      (at 0 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "D"
+      (at 0 -2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Sim.Device" "D"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Sim.Pins" "1=K 2=A"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "diode"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Diode"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "D_0_1"
+      (polyline
+        (pts
+          (xy -1.27 1.27)
+          (xy -1.27 -1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 0)
+          (xy -1.27 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 1.27)
+          (xy 1.27 -1.27)
+          (xy -1.27 0)
+          (xy 1.27 1.27))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "D_1_1"
+      (pin passive line
+        (at -3.81 0 0)
+        (length 2.54)
+        (name "K"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 3.81 0 180)
+        (length 2.54)
+        (name "A"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+(symbol "Connector_Generic:Conn_01x01"
+    (pin_names
+      (offset 1.016) hide)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J"
+      (at 0 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "Conn_01x01"
+      (at 0 -2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "connector"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "Connector*:*_1x??_*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "Conn_01x01_1_1"
+      (rectangle
+        (start -1.27 0.127)
+        (end 0 -0.127)
+        (stroke
+          (width 0.1524)
+          (type default))
+        (fill
+          (type none)))
+      (rectangle
+        (start -1.27 1.27)
+        (end 1.27 -1.27)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 3.81)
+        (name "Pin_1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+(symbol "Device:Q_NPN_EBC"
+    (pin_names
+      (offset 0) hide)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "Q"
+      (at 5.08 1.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "Q_NPN_EBC"
+      (at 5.08 -1.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 5.08 2.54 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "transistor NPN"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "NPN transistor, emitter/base/collector"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "Q_NPN_EBC_0_1"
+      (polyline
+        (pts
+          (xy 0.635 0.635)
+          (xy 2.54 2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.635 -0.635)
+          (xy 2.54 -2.54)
+          (xy 2.54 -2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0.635 1.905)
+          (xy 0.635 -1.905)
+          (xy 0.635 -1.905))
+        (stroke
+          (width 0.508)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.27 -1.778)
+          (xy 1.778 -1.27)
+          (xy 2.286 -2.286)
+          (xy 1.27 -1.778)
+          (xy 1.27 -1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (circle
+        (center 1.27 0)
+        (radius 2.8194)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "Q_NPN_EBC_1_1"
+      (pin passive line
+        (at 2.54 -5.08 90)
+        (length 2.54)
+        (name "E"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -5.08 0 0)
+        (length 5.715)
+        (name "B"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 2.54 5.08 270)
+        (length 2.54)
+        (name "C"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+(symbol "Buchla200:MC1800P"
+    (pin_names
+      (offset 0.762))
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "IC"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "MC1800P"
+      (at 0 -2 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "MC1800P_1_1"
+      (rectangle
+        (start -7.620 12.700)
+        (end 7.620 -12.700)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin passive line
+        (at -12.700 10.160 0)
+        (length 5.080)
+        (name ""
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "9"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.700 5.080 0)
+        (length 5.080)
+        (name ""
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "10"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.700 0.000 0)
+        (length 5.080)
+        (name ""
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "11"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.700 -5.080 0)
+        (length 5.080)
+        (name ""
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "12"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.700 -10.160 0)
+        (length 5.080)
+        (name ""
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "13"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 12.700 0.000 180)
+        (length 5.080)
+        (name "~{}"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "8"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (symbol "MC1800P_2_1"
+      (rectangle
+        (start -7.620 12.700)
+        (end 7.620 -12.700)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin passive line
+        (at -12.700 10.160 0)
+        (length 5.080)
+        (name ""
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.700 5.080 0)
+        (length 5.080)
+        (name ""
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.700 0.000 0)
+        (length 5.080)
+        (name ""
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.700 -5.080 0)
+        (length 5.080)
+        (name ""
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at -12.700 -10.160 0)
+        (length 5.080)
+        (name ""
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 12.700 0.000 180)
+        (length 5.080)
+        (name "~{}"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (symbol "MC1800P_3_1"
+      (rectangle
+        (start -5.080 5.080)
+        (end 5.080 -5.080)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin passive line
+        (at 0.000 10.160 270)
+        (length 5.080)
+        (name "VCC"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "14"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0.000 -10.160 90)
+        (length 5.080)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "7"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+(symbol "74xx:74LS04"
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 1.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "74LS04"
+      (at 0 -1.27 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "http://www.ti.com/lit/gpn/sn74LS04"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_locked" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "ki_keywords" "TTL not inv"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Hex Inverter"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "DIP*W7.62mm* SSOP?14* TSSOP?14*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "74LS04_1_0"
+      (polyline
+        (pts
+          (xy -3.81 3.81)
+          (xy -3.81 -3.81)
+          (xy 3.81 0)
+          (xy -3.81 3.81))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin input line
+        (at -7.62 0 0)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output inverted
+        (at 7.62 0 180)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (symbol "74LS04_2_0"
+      (polyline
+        (pts
+          (xy -3.81 3.81)
+          (xy -3.81 -3.81)
+          (xy 3.81 0)
+          (xy -3.81 3.81))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin input line
+        (at -7.62 0 0)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output inverted
+        (at 7.62 0 180)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "4"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (symbol "74LS04_3_0"
+      (polyline
+        (pts
+          (xy -3.81 3.81)
+          (xy -3.81 -3.81)
+          (xy 3.81 0)
+          (xy -3.81 3.81))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin input line
+        (at -7.62 0 0)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "5"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin output inverted
+        (at 7.62 0 180)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "6"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (symbol "74LS04_4_0"
+      (polyline
+        (pts
+          (xy -3.81 3.81)
+          (xy -3.81 -3.81)
+          (xy 3.81 0)
+          (xy -3.81 3.81))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin output inverted
+        (at 7.62 0 180)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "8"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -7.62 0 0)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "9"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (symbol "74LS04_5_0"
+      (polyline
+        (pts
+          (xy -3.81 3.81)
+          (xy -3.81 -3.81)
+          (xy 3.81 0)
+          (xy -3.81 3.81))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin output inverted
+        (at 7.62 0 180)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "10"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -7.62 0 0)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "11"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (symbol "74LS04_6_0"
+      (polyline
+        (pts
+          (xy -3.81 3.81)
+          (xy -3.81 -3.81)
+          (xy 3.81 0)
+          (xy -3.81 3.81))
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))
+      (pin output inverted
+        (at 7.62 0 180)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "12"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin input line
+        (at -7.62 0 0)
+        (length 3.81)
+        (name "~"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "13"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (symbol "74LS04_7_0"
+      (pin power_in line
+        (at 0 12.7 270)
+        (length 5.08)
+        (name "VCC"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "14"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin power_in line
+        (at 0 -12.7 90)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "7"
+          (effects
+            (font
+              (size 1.27 1.27))))))
+    (symbol "74LS04_7_1"
+      (rectangle
+        (start -5.08 7.62)
+        (end 5.08 -7.62)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background)))))
+(symbol "Device:Lamp"
+    (pin_numbers hide)
+    (pin_names
+      (offset 0.0254) hide)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "LA"
+      (at 0.635 3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "Lamp"
+      (at 0.635 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" ""
+      (at 0 2.54 90)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 0 2.54 90)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "lamp"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Lamp"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "Lamp_0_1"
+      (polyline
+        (pts
+          (xy -1.778 1.778)
+          (xy 1.778 -1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.778 1.778)
+          (xy -1.778 -1.778))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (circle
+        (center 0 0)
+        (radius 2.54)
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "Lamp_1_1"
+      (pin passive line
+        (at 0 -5.08 90)
+        (length 2.54)
+        (name "-"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 5.08 270)
+        (length 2.54)
+        (name "+"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+(symbol "power:+24V"
+    (power)
+    (pin_names
+      (offset 0))
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "#PWR"
+      (at 0 -3.81 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "+24V"
+      (at 0 3.556 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "global power"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Power symbol creates a global label with name \"+24V\""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "+24V_0_1"
+      (polyline
+        (pts
+          (xy -0.762 1.27)
+          (xy 0 2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 0)
+          (xy 0 2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.54)
+          (xy 0.762 1.27))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "+24V_1_1"
+      (pin power_in line
+        (at 0 0 90)
+        (length 0) hide
+        (name "+24V"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+(symbol "Device:R_Potentiometer_US"
+    (pin_names
+      (offset 1.016) hide)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "RV"
+      (at -4.445 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "R_Potentiometer_US"
+      (at -2.54 0 90)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_keywords" "resistor variable"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_description" "Potentiometer, US symbol"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "ki_fp_filters" "Potentiometer*"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (symbol "R_Potentiometer_US_0_1"
+      (polyline
+        (pts
+          (xy 0 -2.286)
+          (xy 0 -2.54))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.54)
+          (xy 0 2.286))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 2.54 0)
+          (xy 1.524 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 1.143 0)
+          (xy 2.286 0.508)
+          (xy 2.286 -0.508)
+          (xy 1.143 0))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type outline)))
+      (polyline
+        (pts
+          (xy 0 -0.762)
+          (xy 1.016 -1.143)
+          (xy 0 -1.524)
+          (xy -1.016 -1.905)
+          (xy 0 -2.286))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 0.762)
+          (xy 1.016 0.381)
+          (xy 0 0)
+          (xy -1.016 -0.381)
+          (xy 0 -0.762))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none)))
+      (polyline
+        (pts
+          (xy 0 2.286)
+          (xy 1.016 1.905)
+          (xy 0 1.524)
+          (xy -1.016 1.143)
+          (xy 0 0.762))
+        (stroke
+          (width 0)
+          (type default))
+        (fill
+          (type none))))
+    (symbol "R_Potentiometer_US_1_1"
+      (pin passive line
+        (at 0 3.81 270)
+        (length 1.27)
+        (name "1"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "1"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 3.81 0 180)
+        (length 1.27)
+        (name "2"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "2"
+          (effects
+            (font
+              (size 1.27 1.27)))))
+      (pin passive line
+        (at 0 -3.81 90)
+        (length 1.27)
+        (name "3"
+          (effects
+            (font
+              (size 1.27 1.27))))
+        (number "3"
+          (effects
+            (font
+              (size 1.27 1.27)))))))
+)
+(junction (at 45.720 50.800) (diameter 0) (color 0 0 0 0) (uuid 2ff80fa9-66dd-5ce0-a2f5-83a4852ebec4))
+(junction (at 45.720 157.480) (diameter 0) (color 0 0 0 0) (uuid 661e5174-44a7-553d-bd46-c69d1c1d2e84))
+(junction (at 45.720 264.160) (diameter 0) (color 0 0 0 0) (uuid 95d8890d-64d2-5e69-9b35-3e8ff9843db7))
+(junction (at 50.800 50.800) (diameter 0) (color 0 0 0 0) (uuid 7d8914e4-c295-524f-afc5-7f483cd9a880))
+(junction (at 50.800 157.480) (diameter 0) (color 0 0 0 0) (uuid 2cb087e7-e3d5-50c2-b1bf-d5b321eee8f9))
+(junction (at 50.800 264.160) (diameter 0) (color 0 0 0 0) (uuid 4adf6734-4e38-5747-9b4e-f2d7aa65e1e0))
+(junction (at 81.280 38.100) (diameter 0) (color 0 0 0 0) (uuid 65b95a3a-fa4d-5da7-9aed-9de728a4be92))
+(junction (at 81.280 50.800) (diameter 0) (color 0 0 0 0) (uuid 66e5550b-e8af-5b21-a754-34c11d3e0879))
+(junction (at 81.280 144.780) (diameter 0) (color 0 0 0 0) (uuid 08c93bfa-9a86-5ee1-89f4-684675bef0b4))
+(junction (at 81.280 157.480) (diameter 0) (color 0 0 0 0) (uuid 104a5d6a-0776-52b5-a5a0-40bf5ac1d90f))
+(junction (at 81.280 251.460) (diameter 0) (color 0 0 0 0) (uuid ac06db71-06dc-5d07-b8f1-ae3f3f8bf77c))
+(junction (at 81.280 264.160) (diameter 0) (color 0 0 0 0) (uuid 89b8d9d2-f812-592a-8c5b-9011900de644))
+(junction (at 109.220 50.800) (diameter 0) (color 0 0 0 0) (uuid 6b8d31d5-40d1-5c26-885c-2144e34f8fd3))
+(junction (at 109.220 157.480) (diameter 0) (color 0 0 0 0) (uuid a67d495a-5bea-5984-b73f-45296d52c82a))
+(junction (at 109.220 264.160) (diameter 0) (color 0 0 0 0) (uuid 11d7533b-6426-55c4-8795-919683cb84cc))
+(junction (at 137.160 50.800) (diameter 0) (color 0 0 0 0) (uuid ecb94b40-374d-505a-b2cd-e2646fed28ce))
+(junction (at 137.160 157.480) (diameter 0) (color 0 0 0 0) (uuid 5a9a64e6-8922-5a3d-8937-14213ce98e7b))
+(junction (at 137.160 264.160) (diameter 0) (color 0 0 0 0) (uuid 8c59a4af-91df-5df8-bcdd-59cf08b78a3a))
+(wire (pts (xy 22.860 50.800) (xy 25.400 50.800)) (stroke (width 0) (type default)) (uuid 598000a0-fed8-5c45-ab45-68a99ee738a8))
+(wire (pts (xy 22.860 157.480) (xy 25.400 157.480)) (stroke (width 0) (type default)) (uuid 423b07ec-1017-5853-9f75-392246ed3c24))
+(wire (pts (xy 22.860 264.160) (xy 25.400 264.160)) (stroke (width 0) (type default)) (uuid c2dc5bc8-f320-55f7-be52-afad8705f984))
+(wire (pts (xy 35.560 50.800) (xy 45.720 50.800)) (stroke (width 0) (type default)) (uuid ef26b585-7589-52b5-8f6b-5f20cdd029cf))
+(wire (pts (xy 35.560 157.480) (xy 45.720 157.480)) (stroke (width 0) (type default)) (uuid 0f918a05-f573-57e9-a27a-b6c155313ead))
+(wire (pts (xy 35.560 264.160) (xy 45.720 264.160)) (stroke (width 0) (type default)) (uuid a1791dce-d6a7-5806-9043-3e6eafea7598))
+(wire (pts (xy 45.720 50.800) (xy 45.720 55.880)) (stroke (width 0) (type default)) (uuid 1215dd54-7cac-5733-aae3-cbf0e4906c9b))
+(wire (pts (xy 45.720 50.800) (xy 50.800 50.800)) (stroke (width 0) (type default)) (uuid ec2c9f41-98be-5a2d-9fac-f0ec11399b1a))
+(wire (pts (xy 45.720 55.880) (xy 45.720 60.960)) (stroke (width 0) (type default)) (uuid 7ba1d94f-6e62-5859-8376-e89c4c849509))
+(wire (pts (xy 45.720 68.580) (xy 45.720 73.660)) (stroke (width 0) (type default)) (uuid 473ec0b6-a520-57fc-8a00-c37fbab5a11e))
+(wire (pts (xy 45.720 157.480) (xy 45.720 162.560)) (stroke (width 0) (type default)) (uuid b4de8a3e-0c18-55e3-8a0d-ed95a9f835f4))
+(wire (pts (xy 45.720 157.480) (xy 50.800 157.480)) (stroke (width 0) (type default)) (uuid b1f9a8f2-27c5-51e3-87d5-85ef7182a63e))
+(wire (pts (xy 45.720 162.560) (xy 45.720 167.640)) (stroke (width 0) (type default)) (uuid 7ae54a77-ff33-578c-84e5-fb2ea6641bb6))
+(wire (pts (xy 45.720 175.260) (xy 45.720 180.340)) (stroke (width 0) (type default)) (uuid 67c269e8-7e5b-5b46-b888-a32ae031da74))
+(wire (pts (xy 45.720 264.160) (xy 45.720 269.240)) (stroke (width 0) (type default)) (uuid 53d2ae3c-55f5-5ae4-b2ca-9a8998ea687f))
+(wire (pts (xy 45.720 264.160) (xy 50.800 264.160)) (stroke (width 0) (type default)) (uuid 0528e62e-3122-5702-baf5-d4d97408b718))
+(wire (pts (xy 45.720 269.240) (xy 45.720 274.320)) (stroke (width 0) (type default)) (uuid 95dd3e14-04f1-5750-90ab-cfdcba7475ea))
+(wire (pts (xy 45.720 281.940) (xy 45.720 287.020)) (stroke (width 0) (type default)) (uuid 1ce036ce-594b-57eb-a45b-a4ac0551cee1))
+(wire (pts (xy 50.800 38.100) (xy 50.800 50.800)) (stroke (width 0) (type default)) (uuid cc5799a3-4b0f-5ea6-9f04-aa513b1268b7))
+(wire (pts (xy 50.800 38.100) (xy 55.880 38.100)) (stroke (width 0) (type default)) (uuid 861cfead-14d9-5f82-8d95-130bec6905df))
+(wire (pts (xy 50.800 50.800) (xy 55.880 50.800)) (stroke (width 0) (type default)) (uuid cfdaa75a-b88f-58f8-8413-8abbc6ca1743))
+(wire (pts (xy 50.800 144.780) (xy 50.800 157.480)) (stroke (width 0) (type default)) (uuid bbbed262-3f79-5c31-9b3b-ddbb010ddf7c))
+(wire (pts (xy 50.800 144.780) (xy 55.880 144.780)) (stroke (width 0) (type default)) (uuid 6ad9e9db-bb9f-5790-8173-7b756d317429))
+(wire (pts (xy 50.800 157.480) (xy 55.880 157.480)) (stroke (width 0) (type default)) (uuid 854e83ba-7bcd-53dc-ae7f-20b9b8aa224c))
+(wire (pts (xy 50.800 251.460) (xy 50.800 264.160)) (stroke (width 0) (type default)) (uuid 71653b2b-bd90-5787-99b6-e9ac441bc275))
+(wire (pts (xy 50.800 251.460) (xy 55.880 251.460)) (stroke (width 0) (type default)) (uuid d927786b-6fb6-561c-9a39-5be6619f8511))
+(wire (pts (xy 50.800 264.160) (xy 55.880 264.160)) (stroke (width 0) (type default)) (uuid fca69e65-66b6-5656-9684-770dc517489d))
+(wire (pts (xy 55.880 38.100) (xy 60.960 38.100)) (stroke (width 0) (type default)) (uuid c99c5977-6f16-5058-8952-b7cf860c9878))
+(wire (pts (xy 55.880 50.800) (xy 60.960 50.800)) (stroke (width 0) (type default)) (uuid 6fa9fdbd-453c-59e7-81f8-87f51fd81126))
+(wire (pts (xy 55.880 144.780) (xy 60.960 144.780)) (stroke (width 0) (type default)) (uuid 9b8a79f1-dc22-51df-a705-314234c801d0))
+(wire (pts (xy 55.880 157.480) (xy 60.960 157.480)) (stroke (width 0) (type default)) (uuid 29ad1252-601b-5065-98c2-bdb764ee0ef3))
+(wire (pts (xy 55.880 251.460) (xy 60.960 251.460)) (stroke (width 0) (type default)) (uuid 12e09f6c-2052-5cea-a35d-265f4cb7eca6))
+(wire (pts (xy 55.880 264.160) (xy 60.960 264.160)) (stroke (width 0) (type default)) (uuid bcc27af2-6174-5854-a061-d84ae583f7f0))
+(wire (pts (xy 68.580 38.100) (xy 73.660 38.100)) (stroke (width 0) (type default)) (uuid 3f6ee6b8-868b-58f8-a45c-60266f60928f))
+(wire (pts (xy 68.580 50.800) (xy 73.660 50.800)) (stroke (width 0) (type default)) (uuid 96102011-3e09-5207-b57a-c625063695c1))
+(wire (pts (xy 68.580 144.780) (xy 73.660 144.780)) (stroke (width 0) (type default)) (uuid 142b4a0a-4d4f-57af-9deb-0a9c04a8e3e3))
+(wire (pts (xy 68.580 157.480) (xy 73.660 157.480)) (stroke (width 0) (type default)) (uuid 2b9fc06d-613f-56d3-b4ed-54ece8801afe))
+(wire (pts (xy 68.580 251.460) (xy 73.660 251.460)) (stroke (width 0) (type default)) (uuid d8055dde-04c1-5d96-a792-0c0ea0b8545f))
+(wire (pts (xy 68.580 264.160) (xy 73.660 264.160)) (stroke (width 0) (type default)) (uuid d3c20cec-fd41-5f3c-89d8-bb5ab67b1b80))
+(wire (pts (xy 73.660 38.100) (xy 81.280 38.100)) (stroke (width 0) (type default)) (uuid 2d52c71b-e390-5499-ad21-2c714b0615ec))
+(wire (pts (xy 73.660 50.800) (xy 81.280 50.800)) (stroke (width 0) (type default)) (uuid ab5a0282-6df6-5bd8-bc52-2678a7611832))
+(wire (pts (xy 73.660 144.780) (xy 81.280 144.780)) (stroke (width 0) (type default)) (uuid 2993b28b-0397-5995-92b0-64393deafddc))
+(wire (pts (xy 73.660 157.480) (xy 81.280 157.480)) (stroke (width 0) (type default)) (uuid d47c523d-0e20-5dfa-b27f-a8cbb10c0168))
+(wire (pts (xy 73.660 251.460) (xy 81.280 251.460)) (stroke (width 0) (type default)) (uuid 2d7457a3-b04c-5e72-87d8-9d01a4321fe2))
+(wire (pts (xy 73.660 264.160) (xy 81.280 264.160)) (stroke (width 0) (type default)) (uuid b12ac307-4b5b-588d-8ccb-1a31716f9b01))
+(wire (pts (xy 81.280 33.020) (xy 81.280 38.100)) (stroke (width 0) (type default)) (uuid 9e50adfd-825e-544c-a135-e8b1d4d147c4))
+(wire (pts (xy 81.280 33.020) (xy 86.360 33.020)) (stroke (width 0) (type default)) (uuid 7a8d9a78-b1a2-57bf-af76-4538e868265b))
+(wire (pts (xy 81.280 38.100) (xy 81.280 50.800)) (stroke (width 0) (type default)) (uuid 4ee8e589-6156-5660-9243-8096d49e19af))
+(wire (pts (xy 81.280 50.800) (xy 81.280 88.900)) (stroke (width 0) (type default)) (uuid 5c17275c-25ae-5067-80ff-fae9e3d2f978))
+(wire (pts (xy 81.280 50.800) (xy 86.360 50.800)) (stroke (width 0) (type default)) (uuid b4a6ff6f-529a-5066-a69c-aa1a12ba2a14))
+(wire (pts (xy 81.280 88.900) (xy 86.360 88.900)) (stroke (width 0) (type default)) (uuid 826ad437-5237-5e85-8f19-4ce74ce64e10))
+(wire (pts (xy 81.280 139.700) (xy 81.280 144.780)) (stroke (width 0) (type default)) (uuid f6f7e388-4fc2-5528-9853-db09c7071c55))
+(wire (pts (xy 81.280 139.700) (xy 86.360 139.700)) (stroke (width 0) (type default)) (uuid 5aaf9171-3b3a-5299-b644-a87ef78b84ee))
+(wire (pts (xy 81.280 144.780) (xy 81.280 157.480)) (stroke (width 0) (type default)) (uuid 19d5655c-e9ce-5009-89c8-c0b5cd4c9885))
+(wire (pts (xy 81.280 157.480) (xy 81.280 195.580)) (stroke (width 0) (type default)) (uuid 52358e2e-5798-5810-b6c6-33d42aa08264))
+(wire (pts (xy 81.280 157.480) (xy 86.360 157.480)) (stroke (width 0) (type default)) (uuid d936d9fc-4dce-5811-b4da-c615ba50fec8))
+(wire (pts (xy 81.280 195.580) (xy 86.360 195.580)) (stroke (width 0) (type default)) (uuid b2b35605-9dca-5151-b595-379c38f6f9ab))
+(wire (pts (xy 81.280 246.380) (xy 81.280 251.460)) (stroke (width 0) (type default)) (uuid 4a311427-cb48-5a44-b2a3-012d29e74c02))
+(wire (pts (xy 81.280 246.380) (xy 86.360 246.380)) (stroke (width 0) (type default)) (uuid 9a39699f-4b56-501b-b29b-6beeff452e3c))
+(wire (pts (xy 81.280 251.460) (xy 81.280 264.160)) (stroke (width 0) (type default)) (uuid 88c1ffd9-a610-5e23-a2f2-a160a760f184))
+(wire (pts (xy 81.280 264.160) (xy 81.280 302.260)) (stroke (width 0) (type default)) (uuid 27324946-b322-5105-9527-a0457a8e5cf7))
+(wire (pts (xy 81.280 264.160) (xy 86.360 264.160)) (stroke (width 0) (type default)) (uuid 5cc1512a-1700-5e09-b600-3352ce823346))
+(wire (pts (xy 81.280 302.260) (xy 86.360 302.260)) (stroke (width 0) (type default)) (uuid 03e3a241-2dd8-53e6-a703-9481c9d89296))
+(wire (pts (xy 86.360 33.020) (xy 91.440 33.020)) (stroke (width 0) (type default)) (uuid 9902d7da-6a5e-5122-a3f6-8f8c3ed15920))
+(wire (pts (xy 86.360 50.800) (xy 91.440 50.800)) (stroke (width 0) (type default)) (uuid 74076d7b-38c6-5035-9bcf-b64f2cc76ccc))
+(wire (pts (xy 86.360 88.900) (xy 91.440 88.900)) (stroke (width 0) (type default)) (uuid 448c9451-9747-5135-a008-d37acd754a7a))
+(wire (pts (xy 86.360 139.700) (xy 91.440 139.700)) (stroke (width 0) (type default)) (uuid 5e386b0c-94be-5e29-b239-fe1fd5698976))
+(wire (pts (xy 86.360 157.480) (xy 91.440 157.480)) (stroke (width 0) (type default)) (uuid bd559e78-3d3e-5971-bdeb-37e13ab2a876))
+(wire (pts (xy 86.360 195.580) (xy 91.440 195.580)) (stroke (width 0) (type default)) (uuid f6bcbb79-cf22-5494-9c0e-c5d5a3f8a222))
+(wire (pts (xy 86.360 246.380) (xy 91.440 246.380)) (stroke (width 0) (type default)) (uuid 3d30118b-4275-5a88-847a-674cdc99a25e))
+(wire (pts (xy 86.360 264.160) (xy 91.440 264.160)) (stroke (width 0) (type default)) (uuid be83df7e-cbee-55c5-9ae8-a220b9ac30fc))
+(wire (pts (xy 86.360 302.260) (xy 91.440 302.260)) (stroke (width 0) (type default)) (uuid b9725adc-881b-5100-ac07-d903ccc2cdbb))
+(wire (pts (xy 99.060 33.020) (xy 104.140 33.020)) (stroke (width 0) (type default)) (uuid 44984270-a0d5-5561-a7db-bf7d93d43070))
+(wire (pts (xy 99.060 50.800) (xy 104.140 50.800)) (stroke (width 0) (type default)) (uuid b906887a-36b0-5747-a8fd-dbb98e5b0601))
+(wire (pts (xy 99.060 88.900) (xy 104.140 88.900)) (stroke (width 0) (type default)) (uuid 5818915d-52d2-5f20-b939-04aeec6c6a68))
+(wire (pts (xy 99.060 139.700) (xy 104.140 139.700)) (stroke (width 0) (type default)) (uuid f184b142-74c2-5b07-9337-83ada1c0344d))
+(wire (pts (xy 99.060 157.480) (xy 104.140 157.480)) (stroke (width 0) (type default)) (uuid 1670b00c-d7ab-59cb-ae22-6605dd78a219))
+(wire (pts (xy 99.060 195.580) (xy 104.140 195.580)) (stroke (width 0) (type default)) (uuid e8afbbc6-88b7-5fbd-803d-5a04b768ab13))
+(wire (pts (xy 99.060 246.380) (xy 104.140 246.380)) (stroke (width 0) (type default)) (uuid 1933281e-71c5-5b50-aece-35e0cc399b6e))
+(wire (pts (xy 99.060 264.160) (xy 104.140 264.160)) (stroke (width 0) (type default)) (uuid ea7bde57-7055-5189-ba66-20fdb1898beb))
+(wire (pts (xy 99.060 302.260) (xy 104.140 302.260)) (stroke (width 0) (type default)) (uuid 5ddbe155-7e2c-51a6-a2f7-e45d0372c784))
+(wire (pts (xy 104.140 33.020) (xy 111.760 33.020)) (stroke (width 0) (type default)) (uuid 2fe000ee-6a5b-5fe1-a8fd-b906bebc45aa))
+(wire (pts (xy 104.140 50.800) (xy 109.220 50.800)) (stroke (width 0) (type default)) (uuid d681a738-56f7-5934-834d-f05ee78ec070))
+(wire (pts (xy 104.140 88.900) (xy 109.220 88.900)) (stroke (width 0) (type default)) (uuid b256cc4e-6dbf-5772-a2d8-a07abcd29669))
+(wire (pts (xy 104.140 139.700) (xy 111.760 139.700)) (stroke (width 0) (type default)) (uuid d5afcbb5-3aaa-539e-ab61-90d0a1fba9e6))
+(wire (pts (xy 104.140 157.480) (xy 109.220 157.480)) (stroke (width 0) (type default)) (uuid 5aa3b7ba-f111-5f02-90ef-3ccd0b4e25d6))
+(wire (pts (xy 104.140 195.580) (xy 109.220 195.580)) (stroke (width 0) (type default)) (uuid d530438e-1675-5e92-9fae-eb6bc782ad8f))
+(wire (pts (xy 104.140 246.380) (xy 111.760 246.380)) (stroke (width 0) (type default)) (uuid db25c120-fa53-5fd7-a35b-005ce622a5cc))
+(wire (pts (xy 104.140 264.160) (xy 109.220 264.160)) (stroke (width 0) (type default)) (uuid b80f5266-4051-5b19-8d8c-ac3fdc07cba0))
+(wire (pts (xy 104.140 302.260) (xy 109.220 302.260)) (stroke (width 0) (type default)) (uuid b8e59380-91bc-5e4b-a173-8df9ab87965e))
+(wire (pts (xy 109.220 50.800) (xy 109.220 55.880)) (stroke (width 0) (type default)) (uuid c7cafd40-b9dc-5899-8463-b16db8b2763c))
+(wire (pts (xy 109.220 50.800) (xy 114.300 50.800)) (stroke (width 0) (type default)) (uuid f3515587-62c6-57d6-95be-e6ba086dcc3b))
+(wire (pts (xy 109.220 55.880) (xy 109.220 60.960)) (stroke (width 0) (type default)) (uuid 7ce3ece4-0fae-5103-b3b8-03cb1955a357))
+(wire (pts (xy 109.220 68.580) (xy 109.220 73.660)) (stroke (width 0) (type default)) (uuid 5e40cec4-d4f1-542c-be05-31e855ed5fe7))
+(wire (pts (xy 109.220 157.480) (xy 109.220 162.560)) (stroke (width 0) (type default)) (uuid 1fd8352a-2784-5531-9764-5d5886b2a18e))
+(wire (pts (xy 109.220 157.480) (xy 114.300 157.480)) (stroke (width 0) (type default)) (uuid 9b791101-d570-5f87-9301-643b697adf4b))
+(wire (pts (xy 109.220 162.560) (xy 109.220 167.640)) (stroke (width 0) (type default)) (uuid 587818b8-fc10-50f2-b8a9-c57264cdf64a))
+(wire (pts (xy 109.220 175.260) (xy 109.220 180.340)) (stroke (width 0) (type default)) (uuid 761a8619-8b15-5281-962e-5ab608009fe8))
+(wire (pts (xy 109.220 264.160) (xy 109.220 269.240)) (stroke (width 0) (type default)) (uuid 75ded84c-d5b5-5db0-aeb9-6be5fcfc63ea))
+(wire (pts (xy 109.220 264.160) (xy 114.300 264.160)) (stroke (width 0) (type default)) (uuid 0896d146-9313-54e4-81e4-03d850541296))
+(wire (pts (xy 109.220 269.240) (xy 109.220 274.320)) (stroke (width 0) (type default)) (uuid 4e1048fa-5835-5ff6-a36f-a3c39d7c0d53))
+(wire (pts (xy 109.220 281.940) (xy 109.220 287.020)) (stroke (width 0) (type default)) (uuid 55768fa6-14ce-5c92-a1b6-29db26565dda))
+(wire (pts (xy 114.300 50.800) (xy 119.380 50.800)) (stroke (width 0) (type default)) (uuid e34784de-33b4-5f10-98d0-3a4ff088cd38))
+(wire (pts (xy 114.300 157.480) (xy 119.380 157.480)) (stroke (width 0) (type default)) (uuid 82dda6ae-4225-51e8-a2ab-988684a47aaf))
+(wire (pts (xy 114.300 264.160) (xy 119.380 264.160)) (stroke (width 0) (type default)) (uuid 9b99d914-5125-56eb-9118-4a36bb05d517))
+(wire (pts (xy 127.000 50.800) (xy 132.080 50.800)) (stroke (width 0) (type default)) (uuid 037fc3ae-d546-527b-b992-48e4b8ebb8f4))
+(wire (pts (xy 127.000 157.480) (xy 132.080 157.480)) (stroke (width 0) (type default)) (uuid 42b9f5e9-a0e9-546f-9171-a39638b50921))
+(wire (pts (xy 127.000 264.160) (xy 132.080 264.160)) (stroke (width 0) (type default)) (uuid 9e592b5d-011c-5883-8175-e90be5848825))
+(wire (pts (xy 132.080 50.800) (xy 137.160 50.800)) (stroke (width 0) (type default)) (uuid f8ce9d54-0c9b-5aae-be8b-38c25bf6417a))
+(wire (pts (xy 132.080 157.480) (xy 137.160 157.480)) (stroke (width 0) (type default)) (uuid 0b19c565-339a-5ff0-93ae-8f18f9ef8b17))
+(wire (pts (xy 132.080 264.160) (xy 137.160 264.160)) (stroke (width 0) (type default)) (uuid ffd76df9-812d-5a9b-9287-15f95ec17dbb))
+(wire (pts (xy 137.160 50.800) (xy 137.160 55.880)) (stroke (width 0) (type default)) (uuid 2cda2156-f903-5d08-847e-3cf263a7d897))
+(wire (pts (xy 137.160 50.800) (xy 144.780 50.800)) (stroke (width 0) (type default)) (uuid 2755a6bb-39e0-5184-975b-d4e8adab06e9))
+(wire (pts (xy 137.160 55.880) (xy 137.160 60.960)) (stroke (width 0) (type default)) (uuid 56d41831-dce1-58b6-b586-59e39344e8e4))
+(wire (pts (xy 137.160 68.580) (xy 137.160 73.660)) (stroke (width 0) (type default)) (uuid bbcf33bd-be18-554d-8854-095e7239dc1c))
+(wire (pts (xy 137.160 157.480) (xy 137.160 162.560)) (stroke (width 0) (type default)) (uuid d4be59ed-6614-5507-b3a7-6e13631a2e5e))
+(wire (pts (xy 137.160 157.480) (xy 144.780 157.480)) (stroke (width 0) (type default)) (uuid 7fdca408-0799-5895-b503-249957add963))
+(wire (pts (xy 137.160 162.560) (xy 137.160 167.640)) (stroke (width 0) (type default)) (uuid 45937f0b-fa34-5415-a653-198fb9d788e6))
+(wire (pts (xy 137.160 175.260) (xy 137.160 180.340)) (stroke (width 0) (type default)) (uuid 3ea6fa23-24ae-5e48-b948-ebb1ddfca1e4))
+(wire (pts (xy 137.160 264.160) (xy 137.160 269.240)) (stroke (width 0) (type default)) (uuid 0bcc4978-f383-5ee5-93bd-d56f8a088f6a))
+(wire (pts (xy 137.160 264.160) (xy 144.780 264.160)) (stroke (width 0) (type default)) (uuid 824d2270-7aae-50b0-a11c-8c889d76222e))
+(wire (pts (xy 137.160 269.240) (xy 137.160 274.320)) (stroke (width 0) (type default)) (uuid 882dfb42-ff0c-5db7-972f-a54444f4e7b7))
+(wire (pts (xy 137.160 281.940) (xy 137.160 287.020)) (stroke (width 0) (type default)) (uuid ccd9725d-e56c-5552-93db-cf905f3662c0))
+(wire (pts (xy 152.400 38.100) (xy 152.400 45.720)) (stroke (width 0) (type default)) (uuid 30d51bc6-cc85-5c15-a444-330ee623aa0f))
+(wire (pts (xy 152.400 55.880) (xy 152.400 73.660)) (stroke (width 0) (type default)) (uuid 46943a6c-6fd4-5c66-845e-3e5b512a03f9))
+(wire (pts (xy 152.400 144.780) (xy 152.400 152.400)) (stroke (width 0) (type default)) (uuid 590b2376-c73b-586f-a34f-7568e5834a5b))
+(wire (pts (xy 152.400 162.560) (xy 152.400 180.340)) (stroke (width 0) (type default)) (uuid 200065d2-fc47-5218-8989-dfa9200e0e9d))
+(wire (pts (xy 152.400 251.460) (xy 152.400 259.080)) (stroke (width 0) (type default)) (uuid 8156ebd8-c379-53eb-9b5a-39db81c143fc))
+(wire (pts (xy 152.400 269.240) (xy 152.400 287.020)) (stroke (width 0) (type default)) (uuid dbadc797-0854-5f0b-b87c-bee7cbccd5d7))
+(wire (pts (xy 187.960 40.640) (xy 193.040 40.640)) (stroke (width 0) (type default)) (uuid 3ff5dc4a-301b-5e2d-ab9f-1fafb57a7b74))
+(wire (pts (xy 187.960 45.720) (xy 193.040 45.720)) (stroke (width 0) (type default)) (uuid 0556e24a-d8e8-5093-aca3-2d30eb950630))
+(wire (pts (xy 187.960 50.800) (xy 193.040 50.800)) (stroke (width 0) (type default)) (uuid c122dab9-3fe3-50a6-9168-a380e61b4132))
+(wire (pts (xy 187.960 55.880) (xy 193.040 55.880)) (stroke (width 0) (type default)) (uuid e8e5f036-cd29-5c58-97b5-05f1b2a89e04))
+(wire (pts (xy 187.960 60.960) (xy 193.040 60.960)) (stroke (width 0) (type default)) (uuid 66a00fe7-e69c-5f09-8d89-9b9c8994e31d))
+(wire (pts (xy 187.960 147.320) (xy 193.040 147.320)) (stroke (width 0) (type default)) (uuid 4eae5663-66e7-5007-b8bb-0b10a3270f4b))
+(wire (pts (xy 187.960 152.400) (xy 193.040 152.400)) (stroke (width 0) (type default)) (uuid ddaea5c3-8681-512d-bd63-3137457d9f48))
+(wire (pts (xy 187.960 157.480) (xy 193.040 157.480)) (stroke (width 0) (type default)) (uuid ca4a0684-9e9a-5949-bf70-5ab3ee987a2b))
+(wire (pts (xy 187.960 162.560) (xy 193.040 162.560)) (stroke (width 0) (type default)) (uuid 26a41a22-db04-5772-9136-5eac44a4df3a))
+(wire (pts (xy 187.960 167.640) (xy 193.040 167.640)) (stroke (width 0) (type default)) (uuid 151af0c0-ca72-56e0-bdb7-2183401c3945))
+(wire (pts (xy 187.960 254.000) (xy 193.040 254.000)) (stroke (width 0) (type default)) (uuid a121ab8c-5a02-5ece-bcfd-82b05365d421))
+(wire (pts (xy 187.960 259.080) (xy 193.040 259.080)) (stroke (width 0) (type default)) (uuid 249420e4-5c02-5565-b4bd-0b5a0ecd4a92))
+(wire (pts (xy 187.960 264.160) (xy 193.040 264.160)) (stroke (width 0) (type default)) (uuid 58c4f901-261d-5831-aabe-77a71bdd1548))
+(wire (pts (xy 187.960 269.240) (xy 193.040 269.240)) (stroke (width 0) (type default)) (uuid 349d4f42-da70-5c74-ba1a-3172f4b16e37))
+(wire (pts (xy 187.960 274.320) (xy 193.040 274.320)) (stroke (width 0) (type default)) (uuid 79404937-d1b2-5de5-9d52-32185b9d5dac))
+(wire (pts (xy 193.040 88.900) (xy 198.120 88.900)) (stroke (width 0) (type default)) (uuid f4fb83e8-a978-5724-a844-5dad7826b69e))
+(wire (pts (xy 193.040 195.580) (xy 198.120 195.580)) (stroke (width 0) (type default)) (uuid e9295495-e9c0-548f-8985-fa231d2fee5d))
+(wire (pts (xy 193.040 302.260) (xy 198.120 302.260)) (stroke (width 0) (type default)) (uuid 5d6830cc-f280-516c-813e-82a5b9f65fa5))
+(wire (pts (xy 213.360 88.900) (xy 218.440 88.900)) (stroke (width 0) (type default)) (uuid cc66dea2-15e1-52b0-9c65-93fe670c8536))
+(wire (pts (xy 213.360 195.580) (xy 218.440 195.580)) (stroke (width 0) (type default)) (uuid 127c5197-b4db-58ac-b209-15b6c18cb5eb))
+(wire (pts (xy 213.360 302.260) (xy 218.440 302.260)) (stroke (width 0) (type default)) (uuid 540c5cb9-4907-57d7-922f-937ee05a3145))
+(wire (pts (xy 218.440 50.800) (xy 223.520 50.800)) (stroke (width 0) (type default)) (uuid 87be7da6-3cfe-5642-8692-7d6204fd19df))
+(wire (pts (xy 218.440 157.480) (xy 223.520 157.480)) (stroke (width 0) (type default)) (uuid f52d86ef-753f-5863-9cc3-81823918186f))
+(wire (pts (xy 218.440 264.160) (xy 223.520 264.160)) (stroke (width 0) (type default)) (uuid e8fab9a8-c61f-5de0-97db-21d5c51c757f))
+(wire (pts (xy 269.240 35.560) (xy 274.320 35.560)) (stroke (width 0) (type default)) (uuid c765e6e4-18d5-5473-8af8-6aa47939d535))
+(wire (pts (xy 269.240 66.040) (xy 274.320 66.040)) (stroke (width 0) (type default)) (uuid 4233c2cb-2a0f-53d7-b472-a6bb610bbad3))
+(wire (pts (xy 269.240 93.980) (xy 274.320 93.980)) (stroke (width 0) (type default)) (uuid def9cc30-5715-5d47-adcd-3057f7ffd3be))
+(wire (pts (xy 269.240 142.240) (xy 274.320 142.240)) (stroke (width 0) (type default)) (uuid c5e3ad01-4785-549f-bff2-7029f752b18d))
+(wire (pts (xy 269.240 172.720) (xy 274.320 172.720)) (stroke (width 0) (type default)) (uuid 5d37b1df-7e2b-5d71-8258-9de461adcde8))
+(wire (pts (xy 269.240 200.660) (xy 274.320 200.660)) (stroke (width 0) (type default)) (uuid 339679ff-2486-58a2-b89b-67053076f7e5))
+(wire (pts (xy 269.240 248.920) (xy 274.320 248.920)) (stroke (width 0) (type default)) (uuid 3d4fef83-b044-544a-90b8-22fbf0a7fa9a))
+(wire (pts (xy 269.240 279.400) (xy 274.320 279.400)) (stroke (width 0) (type default)) (uuid cafc226d-7b75-547f-8015-b01746a687fd))
+(wire (pts (xy 269.240 307.340) (xy 274.320 307.340)) (stroke (width 0) (type default)) (uuid 7975d81b-8d7a-564c-9bea-2bc18efd1251))
+(wire (pts (xy 289.560 35.560) (xy 294.640 35.560)) (stroke (width 0) (type default)) (uuid 5de94b1c-fe4f-534a-ad6f-f4e945d46644))
+(wire (pts (xy 289.560 66.040) (xy 312.420 66.040)) (stroke (width 0) (type default)) (uuid d1b4176b-c724-5d39-ba26-23c60ba0f15f))
+(wire (pts (xy 289.560 93.980) (xy 294.640 93.980)) (stroke (width 0) (type default)) (uuid 34747be0-0da0-5f39-8e08-4a399adbabf0))
+(wire (pts (xy 289.560 142.240) (xy 294.640 142.240)) (stroke (width 0) (type default)) (uuid d3c2e864-6812-5bd8-a6e7-359132a72392))
+(wire (pts (xy 289.560 172.720) (xy 312.420 172.720)) (stroke (width 0) (type default)) (uuid 8c590e4e-b7a0-5d7b-bd30-de98c536ba5b))
+(wire (pts (xy 289.560 200.660) (xy 294.640 200.660)) (stroke (width 0) (type default)) (uuid 042635bf-63af-5430-96e8-a1be511083f9))
+(wire (pts (xy 289.560 248.920) (xy 294.640 248.920)) (stroke (width 0) (type default)) (uuid 3b6474a6-3842-51c1-bafc-47f0c834cf28))
+(wire (pts (xy 289.560 279.400) (xy 312.420 279.400)) (stroke (width 0) (type default)) (uuid b90d9578-ca2a-5481-a4f2-aeacd91b5332))
+(wire (pts (xy 289.560 307.340) (xy 294.640 307.340)) (stroke (width 0) (type default)) (uuid c527136b-6524-5658-ba5f-e7d0e7bdad2f))
+(wire (pts (xy 294.640 35.560) (xy 299.720 35.560)) (stroke (width 0) (type default)) (uuid 90838f3c-39de-5e8e-95cc-74ac2c351467))
+(wire (pts (xy 294.640 93.980) (xy 299.720 93.980)) (stroke (width 0) (type default)) (uuid b6d0839a-2ee1-53da-b21a-4c3851407752))
+(wire (pts (xy 294.640 142.240) (xy 299.720 142.240)) (stroke (width 0) (type default)) (uuid ec22c63a-eaae-535f-9c8d-db3d5f9d3ae2))
+(wire (pts (xy 294.640 200.660) (xy 320.040 200.660)) (stroke (width 0) (type default)) (uuid 4528472f-6c4d-5815-90b6-1f1b625aafdf))
+(wire (pts (xy 294.640 248.920) (xy 299.720 248.920)) (stroke (width 0) (type default)) (uuid b2b6bd40-3070-53f3-9f33-2b1a7bbcbd0f))
+(wire (pts (xy 294.640 307.340) (xy 320.040 307.340)) (stroke (width 0) (type default)) (uuid c6758da5-e41f-5e29-a786-fd1ce67b9bd4))
+(wire (pts (xy 304.800 53.340) (xy 312.420 53.340)) (stroke (width 0) (type default)) (uuid 3ae4d761-c08e-5853-ba65-e9d208200e6e))
+(wire (pts (xy 304.800 160.020) (xy 312.420 160.020)) (stroke (width 0) (type default)) (uuid 2bdcb47f-b80f-56b7-8b4b-e85b17cd31ca))
+(wire (pts (xy 304.800 266.700) (xy 312.420 266.700)) (stroke (width 0) (type default)) (uuid 8fddf69c-a9a3-52b5-93db-d350c784b34d))
+(wire (pts (xy 307.340 35.560) (xy 312.420 35.560)) (stroke (width 0) (type default)) (uuid 25074002-7505-5ae1-b2f6-128e03a6b3f4))
+(wire (pts (xy 307.340 93.980) (xy 312.420 93.980)) (stroke (width 0) (type default)) (uuid 3caa02c6-8dbf-5f8d-9b8b-6962aad9615f))
+(wire (pts (xy 307.340 142.240) (xy 312.420 142.240)) (stroke (width 0) (type default)) (uuid eac58df5-fa29-5b78-9bd7-fd0d943ed8ab))
+(wire (pts (xy 307.340 248.920) (xy 312.420 248.920)) (stroke (width 0) (type default)) (uuid 819c6706-81d7-5667-a7a9-045993d351e5))
+(wire (pts (xy 312.420 35.560) (xy 320.040 35.560)) (stroke (width 0) (type default)) (uuid 39629461-c553-5b08-854f-b4e0f0c418ae))
+(wire (pts (xy 312.420 53.340) (xy 312.420 57.150)) (stroke (width 0) (type default)) (uuid cb8f6f68-630f-5089-a6b0-9437a202a298))
+(wire (pts (xy 312.420 64.770) (xy 312.420 66.040)) (stroke (width 0) (type default)) (uuid d1a10dc4-1a7a-5383-8ccb-09be7df7c65a))
+(wire (pts (xy 312.420 93.980) (xy 320.040 93.980)) (stroke (width 0) (type default)) (uuid f0ba3b3f-4549-5a03-9d9d-7becfe762418))
+(wire (pts (xy 312.420 142.240) (xy 320.040 142.240)) (stroke (width 0) (type default)) (uuid c89f1501-ff47-5f56-b155-75c8c445fd3d))
+(wire (pts (xy 312.420 160.020) (xy 312.420 163.830)) (stroke (width 0) (type default)) (uuid 1e58a9d0-dcc9-5aa7-a185-4aec6025c5a3))
+(wire (pts (xy 312.420 171.450) (xy 312.420 172.720)) (stroke (width 0) (type default)) (uuid 7800375f-f850-5205-828d-ef02a9a9e15a))
+(wire (pts (xy 312.420 248.920) (xy 320.040 248.920)) (stroke (width 0) (type default)) (uuid 20549cef-e9f6-5ee8-8021-2c0d2a8492d1))
+(wire (pts (xy 312.420 266.700) (xy 312.420 270.510)) (stroke (width 0) (type default)) (uuid 3d78f917-7dc6-5114-be39-98b3bb8a5b51))
+(wire (pts (xy 312.420 278.130) (xy 312.420 279.400)) (stroke (width 0) (type default)) (uuid 77b0d4f2-5754-5633-b473-e6a094e888c0))
+(wire (pts (xy 316.230 60.960) (xy 322.580 60.960)) (stroke (width 0) (type default)) (uuid 01b0e82d-7baa-50d9-84fe-afd49cf3e54c))
+(wire (pts (xy 316.230 167.640) (xy 322.580 167.640)) (stroke (width 0) (type default)) (uuid 282cc7ed-ca2b-527e-a524-a8c140cf7934))
+(wire (pts (xy 316.230 274.320) (xy 322.580 274.320)) (stroke (width 0) (type default)) (uuid bbc95dad-90c7-5d3a-8a97-fd7dc09f18ec))
+(wire (pts (xy 320.040 35.560) (xy 323.850 35.560)) (stroke (width 0) (type default)) (uuid 5348cb9f-461b-542d-ad45-338e788697f1))
+(wire (pts (xy 320.040 142.240) (xy 323.850 142.240)) (stroke (width 0) (type default)) (uuid 345d6efb-04e5-5b84-9534-7c2d1f2cbfc0))
+(wire (pts (xy 320.040 248.920) (xy 323.850 248.920)) (stroke (width 0) (type default)) (uuid 27fb4a23-dbab-552b-abf9-08f4bb36647c))
+(wire (pts (xy 322.580 60.960) (xy 327.660 60.960)) (stroke (width 0) (type default)) (uuid 7c740099-4a30-5ed2-92a3-c735bc401bb4))
+(wire (pts (xy 322.580 167.640) (xy 327.660 167.640)) (stroke (width 0) (type default)) (uuid a11740d9-ea26-5006-b435-5e4b27bbe070))
+(wire (pts (xy 322.580 274.320) (xy 327.660 274.320)) (stroke (width 0) (type default)) (uuid b936b7e3-a0a6-5700-8df8-c5113755808f))
+(wire (pts (xy 334.010 35.560) (xy 337.820 35.560)) (stroke (width 0) (type default)) (uuid b8c5f593-88cb-5aea-85a4-1f90fffae4dd))
+(wire (pts (xy 334.010 142.240) (xy 337.820 142.240)) (stroke (width 0) (type default)) (uuid d2489990-e3f1-5c49-b9a1-a58077eadeb5))
+(wire (pts (xy 334.010 248.920) (xy 337.820 248.920)) (stroke (width 0) (type default)) (uuid a6f822e6-d035-5f29-99bb-7a79596fc3d3))
+(wire (pts (xy 335.280 60.960) (xy 340.360 60.960)) (stroke (width 0) (type default)) (uuid 116a241f-4878-5862-9246-b8b4f83064f2))
+(wire (pts (xy 335.280 167.640) (xy 340.360 167.640)) (stroke (width 0) (type default)) (uuid 245d0b08-41c0-5707-8656-e6c773f2300e))
+(wire (pts (xy 335.280 274.320) (xy 340.360 274.320)) (stroke (width 0) (type default)) (uuid d99edc8b-3379-5814-85f0-2d22ed91345c))
+(wire (pts (xy 337.820 35.560) (xy 345.440 35.560)) (stroke (width 0) (type default)) (uuid a1715a56-891c-5978-b86c-7f99e460432f))
+(wire (pts (xy 337.820 142.240) (xy 345.440 142.240)) (stroke (width 0) (type default)) (uuid e4f42b75-1dd3-555b-ac2e-230ef6f7dde9))
+(wire (pts (xy 337.820 248.920) (xy 345.440 248.920)) (stroke (width 0) (type default)) (uuid dbba05d0-c6db-55dc-a7a0-67ec3f517e4b))
+(wire (pts (xy 340.360 60.960) (xy 345.440 60.960)) (stroke (width 0) (type default)) (uuid 8bc3f936-b07f-5fb4-ad9b-a506ee375bdb))
+(wire (pts (xy 340.360 167.640) (xy 345.440 167.640)) (stroke (width 0) (type default)) (uuid 09c79c8b-272c-546f-a89c-583d7813e289))
+(wire (pts (xy 340.360 274.320) (xy 345.440 274.320)) (stroke (width 0) (type default)) (uuid 3fe44ba8-c8d6-500f-9e45-b3d65365376f))
+(text "STAGE 4" (at 17.780 22.860 0) (effects (font (size 1.7 1.7) bold) (justify left bottom)) (uuid 763d0151-fe46-5db4-9319-185a09bc7a21))
+(global_label "SWITCH +16V" (shape passive) (at 22.860 50.800 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 2690ac27-b952-5bb7-b6a7-824adea0a3db))
+(global_label "NOT ON 4" (shape passive) (at 152.400 38.100 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid 2b4a8a1f-8bc1-5c81-b467-4f1cf97e7984))
+(global_label "ALL PRESET PULSE" (shape passive) (at 109.220 88.900 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 2417e2cd-e08a-5f60-8c69-3cb413c5774f))
+(global_label "NOT ON 1" (shape passive) (at 187.960 40.640 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 91241fd6-98c0-536a-901d-1d6d9f84bcbd))
+(global_label "NOT ON 2" (shape passive) (at 187.960 45.720 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 39def563-f05f-532e-8f16-8a01b82e6a27))
+(global_label "NOT ON 3" (shape passive) (at 187.960 50.800 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 78e626af-8099-546f-bb4b-baf04ad79b26))
+(global_label "NOT ON 5" (shape passive) (at 187.960 55.880 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 760e6da0-3ca1-5804-ab03-5b871460d893))
+(global_label "NOT ON 6" (shape passive) (at 187.960 60.960 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid f8284c27-1fe0-5be0-8ea2-8fbcd60105a1))
+(global_label "NOT ON 4" (shape passive) (at 223.520 50.800 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 57d54823-2b11-58cd-97d0-0bd0197d5838))
+(global_label "NOT ON 4" (shape passive) (at 193.040 88.900 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid d57f6ebb-43f8-59db-9320-8b95f5c21f7f))
+(global_label "ON 4" (shape passive) (at 218.440 88.900 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid ae07c3af-7c2c-56a0-b41a-de9f36de8ada))
+(global_label "ON 4" (shape passive) (at 269.240 35.560 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 7ecca14c-ced1-590c-94d0-47f823a5bf60))
+(global_label "ON 4" (shape passive) (at 269.240 66.040 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 34174c94-6852-5bec-b76e-45866f2b6556))
+(global_label "REF 7.5V" (shape passive) (at 304.800 53.340 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 9865d2b7-8bc1-5f6e-9f2d-2d8794df15c3))
+(global_label "TUNED SUM" (shape passive) (at 345.440 60.960 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid a25a4707-3835-5650-bec9-e0e7a77362c9))
+(global_label "ON 4" (shape passive) (at 269.240 93.980 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 0766ffce-7de2-5d4b-9b3d-a37124c9dcf0))
+(global_label "FIX 4" (shape passive) (at 320.040 93.980 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid a3fe2118-1ca7-5378-a51d-7a61ce348067))
+(text "STAGE 5" (at 17.780 129.540 0) (effects (font (size 1.7 1.7) bold) (justify left bottom)) (uuid 281627b4-b6ed-5ddc-bcc1-2980198864f3))
+(global_label "SWITCH +16V" (shape passive) (at 22.860 157.480 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 87198ee2-233c-5bfb-8150-d089e9a2144f))
+(global_label "NOT ON 5" (shape passive) (at 152.400 144.780 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid 9a923781-57fb-522c-a98a-6d220384ac0f))
+(global_label "ALL PRESET PULSE" (shape passive) (at 109.220 195.580 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid afc85a90-d9f8-5931-9ee0-e6a519305254))
+(global_label "NOT ON 1" (shape passive) (at 187.960 147.320 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid acb10894-6b66-58e6-956c-0dceec98284d))
+(global_label "NOT ON 2" (shape passive) (at 187.960 152.400 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 3a164cde-2f3f-58e5-b7db-dbaf5292b57c))
+(global_label "NOT ON 3" (shape passive) (at 187.960 157.480 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid f8c630b2-089b-5126-967e-bb86f5ebb793))
+(global_label "NOT ON 4" (shape passive) (at 187.960 162.560 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 3c9ec3e3-4040-5319-826c-d3da21403e76))
+(global_label "NOT ON 6" (shape passive) (at 187.960 167.640 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 3d62d425-5906-5b95-9c7d-5fce9413bff1))
+(global_label "NOT ON 5" (shape passive) (at 223.520 157.480 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid e2b583b5-5544-5f43-a92a-1caf5139e4f6))
+(global_label "NOT ON 5" (shape passive) (at 193.040 195.580 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid ee0a397d-c108-596c-85e4-282047d8dfcd))
+(global_label "ON 5" (shape passive) (at 218.440 195.580 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 96ead47b-a343-5daa-b7b8-e9acec0c78fe))
+(global_label "ON 5" (shape passive) (at 269.240 142.240 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 9404f446-5433-5166-ad49-b96f0554af0f))
+(global_label "ON 5" (shape passive) (at 269.240 172.720 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid e506ec75-7997-5f08-8d33-05bf0dad51a7))
+(global_label "REF 7.5V" (shape passive) (at 304.800 160.020 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 0634a880-85e9-5686-9613-5649f04b9be0))
+(global_label "TUNED SUM" (shape passive) (at 345.440 167.640 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid f56f531f-106d-5eaf-a106-004639e3d870))
+(global_label "ON 5" (shape passive) (at 269.240 200.660 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 9e22f5f1-321e-5e4b-b75c-34ae16238dc8))
+(global_label "FIX 5" (shape passive) (at 320.040 200.660 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid fc0f9dac-2345-54e5-a15f-b00bb0d9972b))
+(text "STAGE 6" (at 17.780 236.220 0) (effects (font (size 1.7 1.7) bold) (justify left bottom)) (uuid f820aade-cfad-588e-b73c-40b2b0831dbf))
+(global_label "SWITCH +16V" (shape passive) (at 22.860 264.160 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid c0520188-434a-518b-bd48-5bef65526e2c))
+(global_label "NOT ON 6" (shape passive) (at 152.400 251.460 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid 2d03ee48-934e-5bb3-a5e9-9bdc3d6513b6))
+(global_label "ALL PRESET PULSE" (shape passive) (at 109.220 302.260 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 6c557548-d7ca-55c0-a328-c6dc9ab5cb18))
+(global_label "NOT ON 1" (shape passive) (at 187.960 254.000 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 3dbf3558-993f-56d4-92c1-ce562c6e0a71))
+(global_label "NOT ON 2" (shape passive) (at 187.960 259.080 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 1ce00375-1e0b-51a9-b4ae-d8d698db38df))
+(global_label "NOT ON 3" (shape passive) (at 187.960 264.160 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 851ec303-e58f-5ac2-bb28-4ba6a08afdbf))
+(global_label "NOT ON 4" (shape passive) (at 187.960 269.240 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 3b77d64c-534d-5432-bd9b-458e183a521e))
+(global_label "NOT ON 5" (shape passive) (at 187.960 274.320 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 0d7b37e5-646f-5460-bb30-720ab87f5995))
+(global_label "NOT ON 6" (shape passive) (at 223.520 264.160 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 9da599b2-eb2d-5953-9ea8-6e01b29c55c4))
+(global_label "NOT ON 6" (shape passive) (at 193.040 302.260 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 31b67a2a-78db-5972-8252-51b00f4ef2b6))
+(global_label "ON 6" (shape passive) (at 218.440 302.260 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 602b8dea-da22-5878-b4f6-310f16a1f16b))
+(global_label "ON 6" (shape passive) (at 269.240 248.920 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 882f594d-ef92-5446-bb39-1625b41481d7))
+(global_label "ON 6" (shape passive) (at 269.240 279.400 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid c91a8a47-40e9-5bd3-9359-0bdfe5cd5054))
+(global_label "REF 7.5V" (shape passive) (at 304.800 266.700 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 0adafe00-4304-5dfa-9e59-b1edbb97ef91))
+(global_label "TUNED SUM" (shape passive) (at 345.440 274.320 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid b8b82bc6-63a1-5e25-a77d-21b9d3ef1dda))
+(global_label "ON 6" (shape passive) (at 269.240 307.340 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid 7568dbdc-e173-59d7-bc3b-e3bd9b8f2b3b))
+(global_label "FIX 6" (shape passive) (at 320.040 307.340 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 3c38977f-f352-5df3-b882-1d6038c328fe))
+(text "?1" (at 35.084 44.450 0) (effects (font (size 1.27 1.27) bold (color 200 0 0 1)) (justify left bottom)) (uuid 52a7e8e9-a8ec-5c03-bfc0-aa769ffd4fd1))
+(text "?2" (at 333.534 33.020 0) (effects (font (size 1.27 1.27) bold (color 200 0 0 1)) (justify left bottom)) (uuid dbc0264d-6829-565f-b2d6-03ecd04a62ed))
+(text "?1" (at 35.084 151.130 0) (effects (font (size 1.27 1.27) bold (color 200 0 0 1)) (justify left bottom)) (uuid 6a058631-1a2c-51e3-a9c5-f116f77afb56))
+(text "?2" (at 333.534 139.700 0) (effects (font (size 1.27 1.27) bold (color 200 0 0 1)) (justify left bottom)) (uuid 1ee082dc-45fb-57d1-a8b5-c5c98372b4dd))
+(text "?1" (at 35.084 257.810 0) (effects (font (size 1.27 1.27) bold (color 200 0 0 1)) (justify left bottom)) (uuid ad92e8fc-3f80-5460-b7a9-6facee0963b8))
+(text "?2" (at 333.534 246.380 0) (effects (font (size 1.27 1.27) bold (color 200 0 0 1)) (justify left bottom)) (uuid 187c085c-e407-5b96-a18b-d47cf5e97dc1))
+(text "NOT SURE\n?1 SW801 to SW806: \"Switchcraft\", no type number\n?2 LA801 to LA806: no lamp type on the drawing" (at 20.320 363.220 0) (effects (font (size 1.4 1.4) bold (color 200 0 0 1)) (justify left bottom)) (uuid b8bcd1a3-4bab-5e45-b631-fc54893c032f))
+(symbol (lib_id "Switch:SW_SPST") (at 30.480 50.800 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 6e69bd5f-1152-570e-8a8f-e88e7f0db0cd) (property "Reference" "SW804" (at 30.480 43.180 0) (effects (font (size 1.27 1.27))))(property "Value" "PRESET 4" (at 30.480 58.420 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 30.480 50.800 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 30.480 50.800 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid df22fe35-d22b-5d00-9c64-daf3a6f4ed13))(pin "2" (uuid 5287921d-af5a-526c-82a2-e8ef5c46de97))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "SW804") (unit 1)))))
+(symbol (lib_id "Device:C") (at 45.720 64.770 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid c94ae2a0-3de7-56ef-9e6b-3b39031be712) (property "Reference" "C811" (at 43.180 63.500 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" ".05uF" (at 43.180 66.040 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 45.720 64.770 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 45.720 64.770 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid bc65a7a8-f889-504d-80b7-db199e531f52))(pin "2" (uuid 5da7227f-1674-5dfe-aa35-dcbcf240a58e))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "C811") (unit 1)))))
+(symbol (lib_id "power:GND") (at 45.720 73.660 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 1a7634ff-08d1-5ed4-a15d-59084079771b) (property "Reference" "#PWR66002" (at 48.260 72.390 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 45.720 80.010 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 45.720 73.660 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 45.720 73.660 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid bd3c3242-eb6f-5f04-9d7b-192a6f992935))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66002") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 64.770 50.800 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid a98c91eb-aef6-597d-bd34-96fe1a3fb085) (property "Reference" "R829" (at 64.770 46.990 90) (effects (font (size 1.27 1.27))))(property "Value" "10k" (at 64.770 54.610 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 64.770 50.800 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 64.770 50.800 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid dea407f0-1da9-5e1a-b9fd-f01bf5e27143))(pin "2" (uuid f41ad149-c11d-5ff1-bcf0-7fba46b02b34))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R829") (unit 1)))))
+(symbol (lib_id "Device:C") (at 64.770 38.100 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 8cb3b9b9-8fe2-5438-8727-02f5c210415c) (property "Reference" "C810" (at 64.770 34.290 90) (effects (font (size 1.27 1.27))))(property "Value" ".01uF" (at 64.770 41.910 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 64.770 38.100 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 64.770 38.100 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 8ee5028a-b91d-5455-9db5-31257811faa1))(pin "2" (uuid 1f028217-c46f-52dc-a8aa-c9fd1754beaf))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "C810") (unit 1)))))
+(symbol (lib_id "Device:D") (at 95.250 33.020 180) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 830fce1b-6b50-5f7f-a96d-efcab7177b31) (property "Reference" "D807" (at 95.250 29.210 0) (effects (font (size 1.27 1.27))))(property "Value" "1N457" (at 95.250 36.830 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 95.250 33.020 0) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 95.250 33.020 0) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid efa891ea-55a8-5093-bf8b-3aefc4479203))(pin "2" (uuid ad414461-18d0-54f5-be4d-27df0aef0a4c))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "D807") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 116.840 33.020 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid fd437b40-a25c-5fd6-a89c-cd43c4c613eb) (property "Reference" "J804" (at 113.030 26.670 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "PULSE 4 OUT" (at 113.030 29.210 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 116.840 33.020 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 116.840 33.020 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 4490ff11-703d-5d7f-984d-4ad7a07bd2f7))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "J804") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 95.250 50.800 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid be2126ed-3c1e-599e-8e08-cf65374ba489) (property "Reference" "R830" (at 95.250 46.990 90) (effects (font (size 1.27 1.27))))(property "Value" "10k" (at 95.250 54.610 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 95.250 50.800 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 95.250 50.800 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid c5630255-be9b-5ef3-8434-3201336a1437))(pin "2" (uuid 510bcc27-3a42-5c07-b64a-2737d3d9d1fe))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R830") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 109.220 64.770 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 180fb3c4-f366-5e31-8807-30bbd4912fe9) (property "Reference" "R831" (at 106.680 63.500 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" "2.2k" (at 106.680 66.040 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 109.220 64.770 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 109.220 64.770 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid aec31502-f930-5527-b183-1be01a8baa00))(pin "2" (uuid 4e29b087-c62c-5b09-84b9-61b12de6ec83))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R831") (unit 1)))))
+(symbol (lib_id "power:GND") (at 109.220 73.660 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 742070b6-7457-526f-b917-c63c3087c197) (property "Reference" "#PWR66009" (at 111.760 72.390 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 109.220 80.010 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 109.220 73.660 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 109.220 73.660 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid b9df78fa-5738-5d2a-b911-040e98ed24e8))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66009") (unit 1)))))
+(symbol (lib_id "Device:C") (at 123.190 50.800 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 20363ed2-31ab-5ce4-998a-d55857c3bd62) (property "Reference" "C812" (at 123.190 46.990 90) (effects (font (size 1.27 1.27))))(property "Value" ".01uF" (at 123.190 54.610 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 123.190 50.800 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 123.190 50.800 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 030baf96-a80c-51f1-b9ad-cd2eb8446be6))(pin "2" (uuid e6e1f068-4480-5523-91b4-6e39c800a450))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "C812") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 137.160 64.770 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid a24a2ee1-a972-5e60-b670-9d9661f7afd0) (property "Reference" "R832" (at 134.620 63.500 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" "10k" (at 134.620 66.040 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 137.160 64.770 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 137.160 64.770 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 3a8c5d99-eb34-5f56-a10d-b86ec7812cfd))(pin "2" (uuid abcea220-20e8-578e-b744-c53cd1fe68cd))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R832") (unit 1)))))
+(symbol (lib_id "power:GND") (at 137.160 73.660 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 477aa30c-398b-599d-ae1a-49309eaa2bae) (property "Reference" "#PWR66012" (at 139.700 72.390 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 137.160 80.010 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 137.160 73.660 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 137.160 73.660 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 25ccc880-bcc5-5473-8d16-307fd3d97ebd))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66012") (unit 1)))))
+(symbol (lib_id "Device:Q_NPN_EBC") (at 149.860 50.800 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 997758a9-d34f-50dc-8f78-57ef4b842475) (property "Reference" "Q804" (at 156.210 49.530 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "2N3565" (at 156.210 52.070 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 149.860 50.800 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 149.860 50.800 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 7cd63d05-994d-52ca-bad8-918f855b607b))(pin "2" (uuid f2077c62-aa4e-5f1d-a98f-f5e3981045f2))(pin "3" (uuid f58ba7e4-8d88-50c4-88a4-d5087682b336))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "Q804") (unit 1)))))
+(symbol (lib_id "power:GND") (at 152.400 73.660 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 05f29aad-729f-5b49-8848-84e2aaebd359) (property "Reference" "#PWR66014" (at 154.940 72.390 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 152.400 80.010 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 152.400 73.660 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 152.400 73.660 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid bdbc2b4b-3cee-5d05-9716-18e911dd5707))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66014") (unit 1)))))
+(symbol (lib_id "Device:D") (at 95.250 88.900 180) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 535af5f1-1539-56ae-85f1-5abe10f8d840) (property "Reference" "D808" (at 95.250 85.090 0) (effects (font (size 1.27 1.27))))(property "Value" "1N457" (at 95.250 92.710 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 95.250 88.900 0) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 95.250 88.900 0) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 46d62e3e-770a-5776-be69-fd021af412e7))(pin "2" (uuid f7d166c3-fbbe-5dbe-a3ec-f1d73b38af9f))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "D808") (unit 1)))))
+(symbol (lib_id "Buchla200:MC1800P") (at 205.740 50.800 0) (unit 2) (in_bom yes) (on_board yes) (dnp no) (uuid a66b886c-4bc1-5dc7-a2aa-1088c83f25ca) (property "Reference" "IC802" (at 199.390 33.020 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "MC1800P" (at 199.390 35.560 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 205.740 50.800 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 205.740 50.800 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "5" (uuid 66449a1e-d31f-5dc4-863f-2b748c621d5f))(pin "4" (uuid 6fd64116-dbee-5610-aee0-fb6532052ff9))(pin "3" (uuid 0f6be2a2-f4c1-5da4-bf0b-5daff80f43ba))(pin "2" (uuid f6424a14-241d-5ec4-bb1e-4fe362e2b127))(pin "1" (uuid 68ed3ec8-ebc5-5b50-9c41-76301f7fd38d))(pin "6" (uuid d0dd1388-4a52-5c1f-9fd1-c30441238d50))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC802") (unit 2)))))
+(symbol (lib_id "74xx:74LS04") (at 205.740 88.900 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 7df54663-3b50-5b8f-97d1-362c1a13b9f7) (property "Reference" "IC804" (at 203.200 81.280 0) (effects (font (size 1.27 1.27))))(property "Value" "MC836P" (at 203.200 96.520 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 205.740 88.900 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 205.740 88.900 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 3b45df36-c40c-5170-bfc8-7548c544c464))(pin "2" (uuid 35b87c44-db2e-5b6b-8051-ad1e80e3bcc7))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC804") (unit 1)))))
+(symbol (lib_id "74xx:74LS04") (at 281.940 35.560 0) (unit 4) (in_bom yes) (on_board yes) (dnp no) (uuid 483d9997-e7ec-5e50-bf47-ea6d9e32bd18) (property "Reference" "IC806" (at 279.400 27.940 0) (effects (font (size 1.27 1.27))))(property "Value" "MC1820P" (at 279.400 43.180 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 281.940 35.560 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 281.940 35.560 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "8" (uuid 3019fd32-70b2-566b-9648-d5233b000849))(pin "9" (uuid ac468484-43b0-57ae-87d3-d68ae8f3f715))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC806") (unit 4)))))
+(symbol (lib_id "Device:R_US") (at 303.530 35.560 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 1dbfd658-badf-5dd1-b8ef-0375746d5f02) (property "Reference" "R827" (at 303.530 31.750 90) (effects (font (size 1.27 1.27))))(property "Value" "47" (at 303.530 39.370 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 303.530 35.560 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 303.530 35.560 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 317159bc-a30b-5d9d-a02a-507f2527c3f9))(pin "2" (uuid 4c75256d-562b-55a0-9cf6-6cac2675f224))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R827") (unit 1)))))
+(symbol (lib_id "Device:Lamp") (at 328.930 35.560 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid ff01032a-46d9-5727-af87-ef36e74a9008) (property "Reference" "LA804" (at 328.930 31.750 90) (effects (font (size 1.27 1.27))))(property "Value" "LAMP" (at 328.930 39.370 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 328.930 35.560 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 328.930 35.560 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 4f542ea1-e0ba-5cd4-928a-e94a11cbeb39))(pin "2" (uuid 84054ed6-463d-5470-9cda-0003efa6d906))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "LA804") (unit 1)))))
+(symbol (lib_id "power:+24V") (at 345.440 35.560 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 8900bb52-cd0b-5201-876d-49c4fa571073) (property "Reference" "#PWR66021" (at 347.980 34.290 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "+24V" (at 345.440 30.480 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 345.440 35.560 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 345.440 35.560 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 0129a834-a8d9-59ac-8a07-fa194eee690f))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66021") (unit 1)))))
+(symbol (lib_id "74xx:74LS04") (at 281.940 66.040 0) (unit 6) (in_bom yes) (on_board yes) (dnp no) (uuid 2f1a2445-899f-5595-82a0-58ddbe5daa29) (property "Reference" "IC806" (at 279.400 58.420 0) (effects (font (size 1.27 1.27))))(property "Value" "MC1820P" (at 279.400 73.660 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 281.940 66.040 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 281.940 66.040 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "12" (uuid 8ab32719-9711-5238-9a52-45ba02514405))(pin "13" (uuid 012770b4-992b-54e9-bbe0-8ea4fb48afff))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC806") (unit 6)))))
+(symbol (lib_id "Device:R_Potentiometer_US") (at 312.420 60.960 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 7809222c-8e93-54f4-adb3-3757ba993cfb) (property "Reference" "R825" (at 309.880 59.690 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" "10k" (at 309.880 62.230 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 312.420 60.960 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 312.420 60.960 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 9b2a8720-0724-5a2d-9f6f-ac79712f4b61))(pin "2" (uuid 96f786c2-6a33-54a5-9523-347ebf5123ab))(pin "3" (uuid a388414c-191e-5892-bc0b-27138837537e))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R825") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 331.470 60.960 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 86d02190-4415-5a74-ae59-f68a4ef14e65) (property "Reference" "R826" (at 331.470 57.150 90) (effects (font (size 1.27 1.27))))(property "Value" "49.9k 1%" (at 331.470 64.770 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 331.470 60.960 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 331.470 60.960 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid fe36e783-1369-524c-8792-4f7adef139ea))(pin "2" (uuid efa9b21b-80da-57db-af7e-ecf01b526046))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R826") (unit 1)))))
+(symbol (lib_id "74xx:74LS04") (at 281.940 93.980 0) (unit 5) (in_bom yes) (on_board yes) (dnp no) (uuid c02fbcbf-01ae-532a-857c-b5988ba7adc3) (property "Reference" "IC806" (at 279.400 86.360 0) (effects (font (size 1.27 1.27))))(property "Value" "MC1820P" (at 279.400 101.600 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 281.940 93.980 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 281.940 93.980 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "10" (uuid 458488e9-23ac-5731-9f43-3a400975dbe2))(pin "11" (uuid 48e04756-31ef-5232-89db-de0dc09f9e59))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC806") (unit 5)))))
+(symbol (lib_id "Device:R_US") (at 303.530 93.980 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 5fda336a-c0cb-5f3a-97b3-1b4a84399743) (property "Reference" "R851" (at 303.530 90.170 90) (effects (font (size 1.27 1.27))))(property "Value" "3.3k" (at 303.530 97.790 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 303.530 93.980 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 303.530 93.980 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 872830c6-9831-5e73-9093-6f6d78dfd741))(pin "2" (uuid 99ef0664-4e87-57c9-82f2-b10279a33563))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R851") (unit 1)))))
+(symbol (lib_id "Switch:SW_SPST") (at 30.480 157.480 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid f26cebc8-cdf4-5ea5-ae89-642c43d78a73) (property "Reference" "SW805" (at 30.480 149.860 0) (effects (font (size 1.27 1.27))))(property "Value" "PRESET 5" (at 30.480 165.100 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 30.480 157.480 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 30.480 157.480 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 6449d05a-2269-51cf-9efe-1f18b1c9022c))(pin "2" (uuid a421f53e-bfcd-51ce-bc44-c4e58b247026))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "SW805") (unit 1)))))
+(symbol (lib_id "Device:C") (at 45.720 171.450 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 238b4e19-060e-5f3e-b63a-b73b0f320a32) (property "Reference" "C814" (at 43.180 170.180 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" ".05uF" (at 43.180 172.720 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 45.720 171.450 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 45.720 171.450 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 086ec98d-3fba-55d7-8afa-918ba74b6de4))(pin "2" (uuid 626b35be-3030-5519-ad81-3e3665207e30))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "C814") (unit 1)))))
+(symbol (lib_id "power:GND") (at 45.720 180.340 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 7201252f-8fe6-5440-8322-5551a31cca52) (property "Reference" "#PWR66029" (at 48.260 179.070 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 45.720 186.690 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 45.720 180.340 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 45.720 180.340 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid adc46705-dc1e-568f-b03f-8cb6ce566551))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66029") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 64.770 157.480 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 27f7024f-0f57-58d8-b86a-206029289bb8) (property "Reference" "R837" (at 64.770 153.670 90) (effects (font (size 1.27 1.27))))(property "Value" "10k" (at 64.770 161.290 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 64.770 157.480 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 64.770 157.480 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid ecf9d931-a771-5695-bfa0-4a54b4df7b7d))(pin "2" (uuid 9153c205-e801-564c-9096-d959ad17e834))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R837") (unit 1)))))
+(symbol (lib_id "Device:C") (at 64.770 144.780 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 298c4dd8-4881-534f-898e-82aa81e219be) (property "Reference" "C813" (at 64.770 140.970 90) (effects (font (size 1.27 1.27))))(property "Value" ".01uF" (at 64.770 148.590 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 64.770 144.780 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 64.770 144.780 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 5cb90d1e-6bce-5331-967a-ac155cc10f38))(pin "2" (uuid f834a8dc-bcb4-5d43-9f1e-1f8e7191db7b))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "C813") (unit 1)))))
+(symbol (lib_id "Device:D") (at 95.250 139.700 180) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 429234f7-484f-5b92-b5bc-635a41764251) (property "Reference" "D809" (at 95.250 135.890 0) (effects (font (size 1.27 1.27))))(property "Value" "1N457" (at 95.250 143.510 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 95.250 139.700 0) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 95.250 139.700 0) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 415271f4-69bd-5654-9587-b41f6763b068))(pin "2" (uuid 8a661d57-7fca-515a-aa4e-4e62d42f4323))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "D809") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 116.840 139.700 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 67a8c33f-5ee6-593c-89c6-64b60df33650) (property "Reference" "J805" (at 113.030 133.350 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "PULSE 5 OUT" (at 113.030 135.890 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 116.840 139.700 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 116.840 139.700 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid ca4d3870-24bd-51fc-83fe-a582f4433ed7))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "J805") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 95.250 157.480 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 208618ba-a40d-52a8-b4db-01ea2fa5d56a) (property "Reference" "R838" (at 95.250 153.670 90) (effects (font (size 1.27 1.27))))(property "Value" "10k" (at 95.250 161.290 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 95.250 157.480 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 95.250 157.480 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid cd17fd78-3993-51b7-bbdd-97020ab3db7a))(pin "2" (uuid bdbef453-32d1-5a46-ad72-1679cdd39462))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R838") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 109.220 171.450 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid db4a345c-4546-504d-813c-a9422a2a58de) (property "Reference" "R839" (at 106.680 170.180 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" "2.2k" (at 106.680 172.720 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 109.220 171.450 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 109.220 171.450 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 16c78c96-9d9f-574c-acde-7600edff79ad))(pin "2" (uuid e9e4f393-512c-5356-9a49-a7db6aba4dce))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R839") (unit 1)))))
+(symbol (lib_id "power:GND") (at 109.220 180.340 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 4495fe40-c4a8-56f7-9ed9-64fb764f80eb) (property "Reference" "#PWR66036" (at 111.760 179.070 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 109.220 186.690 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 109.220 180.340 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 109.220 180.340 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 35b8fd41-8e3c-5135-8024-d5d397cc4a9e))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66036") (unit 1)))))
+(symbol (lib_id "Device:C") (at 123.190 157.480 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 0be942f8-1930-58a8-bcb3-dd27070ccaa4) (property "Reference" "C815" (at 123.190 153.670 90) (effects (font (size 1.27 1.27))))(property "Value" ".01uF" (at 123.190 161.290 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 123.190 157.480 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 123.190 157.480 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 5578721c-7ea4-5f74-ba20-53060d87e875))(pin "2" (uuid 3def4c66-3912-57c4-bde6-8b32416edaea))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "C815") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 137.160 171.450 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid cf2846a2-7c3b-591a-a5de-f8f808c5d4e6) (property "Reference" "R840" (at 134.620 170.180 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" "10k" (at 134.620 172.720 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 137.160 171.450 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 137.160 171.450 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 21594c31-6b1e-5217-adb2-77e0cc5ac3e5))(pin "2" (uuid d7c9a559-5791-5377-b5f5-e62c91b2b195))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R840") (unit 1)))))
+(symbol (lib_id "power:GND") (at 137.160 180.340 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 6dedca39-d306-57f3-95ff-b20da9f8a9ad) (property "Reference" "#PWR66039" (at 139.700 179.070 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 137.160 186.690 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 137.160 180.340 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 137.160 180.340 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 35860a12-beb3-57a9-8658-2e5e8cd7a452))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66039") (unit 1)))))
+(symbol (lib_id "Device:Q_NPN_EBC") (at 149.860 157.480 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 187b506c-d984-54ec-ad07-ba85e7b7267a) (property "Reference" "Q805" (at 156.210 156.210 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "2N3565" (at 156.210 158.750 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 149.860 157.480 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 149.860 157.480 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 9aa0884a-8576-5134-9e7f-4cf8b7b363f3))(pin "2" (uuid df28e1f1-0002-5266-951a-8704944aef46))(pin "3" (uuid ccbee7ca-7cb7-5efa-b964-1b7c4d21462f))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "Q805") (unit 1)))))
+(symbol (lib_id "power:GND") (at 152.400 180.340 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 6205927e-8c96-5947-ba6d-fd9d771dcd4f) (property "Reference" "#PWR66041" (at 154.940 179.070 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 152.400 186.690 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 152.400 180.340 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 152.400 180.340 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid cd67641c-d3b6-5590-99e8-d22eede5b551))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66041") (unit 1)))))
+(symbol (lib_id "Device:D") (at 95.250 195.580 180) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid fe8599ea-1ebb-5d3b-8019-64d16c0efa07) (property "Reference" "D810" (at 95.250 191.770 0) (effects (font (size 1.27 1.27))))(property "Value" "1N457" (at 95.250 199.390 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 95.250 195.580 0) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 95.250 195.580 0) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid ffc20ab2-6727-590d-9d3d-5c9b8f4e2943))(pin "2" (uuid 2f94602b-f693-55da-a685-ccd9da53eece))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "D810") (unit 1)))))
+(symbol (lib_id "Buchla200:MC1800P") (at 205.740 157.480 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 33998734-43dd-5565-b1c9-8650d22916f6) (property "Reference" "IC803" (at 199.390 139.700 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "MC1800P" (at 199.390 142.240 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 205.740 157.480 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 205.740 157.480 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "9" (uuid 0cf6b38d-d2da-5182-bde2-5902e6f2a6b1))(pin "10" (uuid bc4ec623-f21d-5634-8fd6-138d1fe7ecf5))(pin "11" (uuid d52ce1a6-c5ee-5a27-b2cc-66af4649bd23))(pin "12" (uuid a25bf08f-df5a-561b-a36c-926506a301d3))(pin "13" (uuid 79c03237-a73a-53da-9411-2d05679d5001))(pin "8" (uuid 3455d8e7-1bc4-5d94-bc34-bd91389d5c29))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC803") (unit 1)))))
+(symbol (lib_id "74xx:74LS04") (at 205.740 195.580 0) (unit 5) (in_bom yes) (on_board yes) (dnp no) (uuid bfc4812e-ddc1-5868-af56-4743242de03f) (property "Reference" "IC804" (at 203.200 187.960 0) (effects (font (size 1.27 1.27))))(property "Value" "MC836P" (at 203.200 203.200 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 205.740 195.580 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 205.740 195.580 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "10" (uuid eba9c31b-f1e5-5d07-9227-ae51be7b440c))(pin "11" (uuid 0dd740c0-620a-50e3-aed3-48992a48a0c9))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC804") (unit 5)))))
+(symbol (lib_id "74xx:74LS04") (at 281.940 142.240 0) (unit 3) (in_bom yes) (on_board yes) (dnp no) (uuid 2760a445-3974-5bfa-8d96-6192f3e1363b) (property "Reference" "IC807" (at 279.400 134.620 0) (effects (font (size 1.27 1.27))))(property "Value" "MC1820P" (at 279.400 149.860 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 281.940 142.240 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 281.940 142.240 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "5" (uuid b33a62de-4a64-59f5-8b55-cd80cfb2b95d))(pin "6" (uuid fc2bf462-b767-5b2e-af68-da70286d5b9f))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC807") (unit 3)))))
+(symbol (lib_id "Device:R_US") (at 303.530 142.240 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid f25f3f2e-e365-5f23-abfc-3271794f6f03) (property "Reference" "R835" (at 303.530 138.430 90) (effects (font (size 1.27 1.27))))(property "Value" "47" (at 303.530 146.050 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 303.530 142.240 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 303.530 142.240 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid b4327e9a-b9ff-579d-ae11-96b1b770b43d))(pin "2" (uuid 36709a2e-ac95-528d-8782-269ce2557207))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R835") (unit 1)))))
+(symbol (lib_id "Device:Lamp") (at 328.930 142.240 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid d36db085-6a7c-5947-a7e4-a8c71cdf8f34) (property "Reference" "LA805" (at 328.930 138.430 90) (effects (font (size 1.27 1.27))))(property "Value" "LAMP" (at 328.930 146.050 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 328.930 142.240 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 328.930 142.240 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid c0cb5cd6-271a-56e9-a859-ab3dfb73c722))(pin "2" (uuid 8b211cd2-a675-553e-9b0f-3c75262bd32a))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "LA805") (unit 1)))))
+(symbol (lib_id "power:+24V") (at 345.440 142.240 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 4b4ad239-3a48-5d4d-89bf-3748a97e7168) (property "Reference" "#PWR66048" (at 347.980 140.970 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "+24V" (at 345.440 137.160 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 345.440 142.240 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 345.440 142.240 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 9beacdee-e62e-5a1f-ae9f-f39362aff536))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66048") (unit 1)))))
+(symbol (lib_id "74xx:74LS04") (at 281.940 172.720 0) (unit 2) (in_bom yes) (on_board yes) (dnp no) (uuid ba91fd8f-3135-5f11-bce7-27adc1ce6da7) (property "Reference" "IC807" (at 279.400 165.100 0) (effects (font (size 1.27 1.27))))(property "Value" "MC1820P" (at 279.400 180.340 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 281.940 172.720 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 281.940 172.720 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "3" (uuid 1d280f14-6335-5621-b3c2-d0521ea2fb0b))(pin "4" (uuid 324abcd0-793c-5ee1-bf9a-bd72461390dd))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC807") (unit 2)))))
+(symbol (lib_id "Device:R_Potentiometer_US") (at 312.420 167.640 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid c2b7f231-0af0-5f4f-a7b7-ed9b9b666c28) (property "Reference" "R833" (at 309.880 166.370 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" "10k" (at 309.880 168.910 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 312.420 167.640 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 312.420 167.640 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 8e0fefe7-9992-5bb0-83c8-c80be939ec44))(pin "2" (uuid aa536d9e-a71d-56f3-a080-a4ff873c4db2))(pin "3" (uuid a3dfc715-0fd4-53b3-8e0a-5e5d1c540476))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R833") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 331.470 167.640 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid cac1802a-c236-5215-aebd-2a13f4d5c541) (property "Reference" "R834" (at 331.470 163.830 90) (effects (font (size 1.27 1.27))))(property "Value" "49.9k 1%" (at 331.470 171.450 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 331.470 167.640 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 331.470 167.640 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid bcce2f94-ad9e-54a6-be60-0aeda37ad01e))(pin "2" (uuid b991e387-5b62-5849-ac30-753794c28f15))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R834") (unit 1)))))
+(symbol (lib_id "74xx:74LS04") (at 281.940 200.660 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 0878f8a9-724f-54e6-aa12-dbefcee81577) (property "Reference" "IC807" (at 279.400 193.040 0) (effects (font (size 1.27 1.27))))(property "Value" "MC1820P" (at 279.400 208.280 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 281.940 200.660 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 281.940 200.660 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 48857191-cd4d-5bcd-a741-e8db4633c7aa))(pin "2" (uuid 3712f08b-5341-555c-b1e6-3882236f8929))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC807") (unit 1)))))
+(symbol (lib_id "Switch:SW_SPST") (at 30.480 264.160 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 16394315-abde-56bf-8100-9be2da3916fa) (property "Reference" "SW806" (at 30.480 256.540 0) (effects (font (size 1.27 1.27))))(property "Value" "PRESET 6" (at 30.480 271.780 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 30.480 264.160 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 30.480 264.160 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 45b54917-8068-5a16-998e-2e8e94cdce54))(pin "2" (uuid 495aefc7-8e97-599b-aae5-70ab69c92ba2))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "SW806") (unit 1)))))
+(symbol (lib_id "Device:C") (at 45.720 278.130 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 6ee0784d-3655-5ddc-8c6b-70260d4c46c2) (property "Reference" "C817" (at 43.180 276.860 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" ".05uF" (at 43.180 279.400 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 45.720 278.130 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 45.720 278.130 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 5e907a07-f0ce-5cce-b715-e6a4df932e7c))(pin "2" (uuid be4b3334-8341-5cc3-8585-593c5168427a))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "C817") (unit 1)))))
+(symbol (lib_id "power:GND") (at 45.720 287.020 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 52ee6c54-0b73-5376-96cd-7948b7c58c9a) (property "Reference" "#PWR66055" (at 48.260 285.750 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 45.720 293.370 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 45.720 287.020 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 45.720 287.020 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 2fd46245-d91f-5b6c-84de-0fac8275f67e))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66055") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 64.770 264.160 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid dd73b505-eb81-5cf7-b160-3b43e9db30bf) (property "Reference" "R845" (at 64.770 260.350 90) (effects (font (size 1.27 1.27))))(property "Value" "10k" (at 64.770 267.970 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 64.770 264.160 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 64.770 264.160 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 3fc901b3-60f6-5fae-b827-de6b52ef01cf))(pin "2" (uuid cd879c1e-3940-5b4f-978c-553754910709))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R845") (unit 1)))))
+(symbol (lib_id "Device:C") (at 64.770 251.460 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 468d3887-6e0e-5317-beba-41b9cd37f3b8) (property "Reference" "C816" (at 64.770 247.650 90) (effects (font (size 1.27 1.27))))(property "Value" ".01uF" (at 64.770 255.270 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 64.770 251.460 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 64.770 251.460 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 06309a5e-a7c3-5dad-822a-8fc7721342d4))(pin "2" (uuid 5363dba3-6024-50b5-b4cd-d6e91c9a9c30))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "C816") (unit 1)))))
+(symbol (lib_id "Device:D") (at 95.250 246.380 180) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 412a19d0-7c2d-56ea-b263-10dccb3e1219) (property "Reference" "D811" (at 95.250 242.570 0) (effects (font (size 1.27 1.27))))(property "Value" "1N457" (at 95.250 250.190 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 95.250 246.380 0) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 95.250 246.380 0) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 3cb704e6-382d-5bc0-bee5-dd96188f234c))(pin "2" (uuid ca8a73a1-de83-5776-8823-acbd460b83a6))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "D811") (unit 1)))))
+(symbol (lib_id "Connector_Generic:Conn_01x01") (at 116.840 246.380 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 7851cd03-01c4-5db4-a35c-e7512ea8fe8f) (property "Reference" "J806" (at 113.030 240.030 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "PULSE 6 OUT" (at 113.030 242.570 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 116.840 246.380 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 116.840 246.380 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 99948f72-bea6-51d4-9531-2e738c10e9ad))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "J806") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 95.250 264.160 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid aa14c49e-44ae-5137-a550-f6e5eebc9cf2) (property "Reference" "R846" (at 95.250 260.350 90) (effects (font (size 1.27 1.27))))(property "Value" "10k" (at 95.250 267.970 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 95.250 264.160 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 95.250 264.160 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 643151b5-177d-505f-bf5b-04e9909eb000))(pin "2" (uuid 7720c688-1f76-53c7-8677-9dc83c956dff))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R846") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 109.220 278.130 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 5b0ee195-644d-5cbf-87b6-54a8ca608f78) (property "Reference" "R847" (at 106.680 276.860 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" "2.2k" (at 106.680 279.400 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 109.220 278.130 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 109.220 278.130 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 142cfb06-9938-589e-9be8-ca749636038e))(pin "2" (uuid b8ed9362-33f1-5e65-8306-a02b5d6df598))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R847") (unit 1)))))
+(symbol (lib_id "power:GND") (at 109.220 287.020 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid e5b79abf-10b0-5a85-91d4-49c6830be0df) (property "Reference" "#PWR66062" (at 111.760 285.750 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 109.220 293.370 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 109.220 287.020 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 109.220 287.020 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 81dd3cee-f362-5ad5-a4f0-5ef9e146bff4))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66062") (unit 1)))))
+(symbol (lib_id "Device:C") (at 123.190 264.160 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 81056ef3-3dfa-5f46-a01e-5edc65b69742) (property "Reference" "C818" (at 123.190 260.350 90) (effects (font (size 1.27 1.27))))(property "Value" ".01uF" (at 123.190 267.970 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 123.190 264.160 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 123.190 264.160 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 04f635ef-337b-50c9-80b2-1ed78d601b60))(pin "2" (uuid 391cde19-b82d-519a-a0c4-ede018a39481))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "C818") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 137.160 278.130 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 639618dd-e1ff-5aa8-a3ef-63bcacb38454) (property "Reference" "R848" (at 134.620 276.860 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" "10k" (at 134.620 279.400 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 137.160 278.130 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 137.160 278.130 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 71a0171e-d414-541f-91a8-2e04cf33db01))(pin "2" (uuid e6b9ab56-fd0c-5c86-99d3-2cc6d30d80bf))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R848") (unit 1)))))
+(symbol (lib_id "power:GND") (at 137.160 287.020 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 786d9dc5-6a27-521e-9778-a1e93ee40fd6) (property "Reference" "#PWR66065" (at 139.700 285.750 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 137.160 293.370 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 137.160 287.020 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 137.160 287.020 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 96b1cdd3-d0c7-52ac-99b0-7b1b1142bde3))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66065") (unit 1)))))
+(symbol (lib_id "Device:Q_NPN_EBC") (at 149.860 264.160 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid d2f8a8a1-4469-5225-9230-e9b0749cf939) (property "Reference" "Q806" (at 156.210 262.890 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "2N3565" (at 156.210 265.430 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 149.860 264.160 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 149.860 264.160 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid e9bce5a3-89b1-5c07-bcd4-eb0b77a99593))(pin "2" (uuid 27d4f205-48fd-596b-af25-f00b656e84fa))(pin "3" (uuid 4aa25df5-23aa-5315-94e1-f5ab939be457))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "Q806") (unit 1)))))
+(symbol (lib_id "power:GND") (at 152.400 287.020 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 56cdcf1e-7c29-5bfc-b7b9-4432659586be) (property "Reference" "#PWR66067" (at 154.940 285.750 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "GND" (at 152.400 293.370 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 152.400 287.020 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 152.400 287.020 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 2d964c8b-6022-5956-892f-fdb0dd858757))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66067") (unit 1)))))
+(symbol (lib_id "Device:D") (at 95.250 302.260 180) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid a3d9fd3e-689b-59a8-a6b6-b2aad6b64774) (property "Reference" "D812" (at 95.250 298.450 0) (effects (font (size 1.27 1.27))))(property "Value" "1N457" (at 95.250 306.070 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 95.250 302.260 0) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 95.250 302.260 0) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 31e893f8-f740-5025-bf7a-5cdd94c54ec6))(pin "2" (uuid 12978e7f-6ef6-5cb1-9892-218339571b3a))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "D812") (unit 1)))))
+(symbol (lib_id "Buchla200:MC1800P") (at 205.740 264.160 0) (unit 2) (in_bom yes) (on_board yes) (dnp no) (uuid 457bc54f-bcc2-5191-8158-c491c483fbfd) (property "Reference" "IC803" (at 199.390 246.380 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Value" "MC1800P" (at 199.390 248.920 0) (effects (font (size 1.27 1.27)) (justify left)))(property "Footprint" "" (at 205.740 264.160 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 205.740 264.160 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "5" (uuid a29c8689-7f8b-5228-91e8-4a9507b50024))(pin "4" (uuid 188d129c-d4f0-5d19-8f9f-bcf366f61a0f))(pin "3" (uuid 3d09e1ae-d1b3-5b3d-90a5-2dc7dae22c54))(pin "2" (uuid a0a93918-9757-5c07-a319-6d7c00fd2442))(pin "1" (uuid d372954c-1da6-5ab1-af0f-8d16f4f891bb))(pin "6" (uuid 0183a26a-890d-52c7-a2ed-1255d6f32077))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC803") (unit 2)))))
+(symbol (lib_id "74xx:74LS04") (at 205.740 302.260 0) (unit 6) (in_bom yes) (on_board yes) (dnp no) (uuid 9585b53a-990d-5e49-b50d-6dfcab657de0) (property "Reference" "IC804" (at 203.200 294.640 0) (effects (font (size 1.27 1.27))))(property "Value" "MC836P" (at 203.200 309.880 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 205.740 302.260 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 205.740 302.260 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "12" (uuid ebc32f85-2f8e-584c-968f-5f9d40edf7ff))(pin "13" (uuid 5be4b1ee-93f9-51ba-bbd8-c6814ede0fcb))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC804") (unit 6)))))
+(symbol (lib_id "74xx:74LS04") (at 281.940 248.920 0) (unit 5) (in_bom yes) (on_board yes) (dnp no) (uuid c160f2d9-6d2a-5ca5-8600-3f726b8c080d) (property "Reference" "IC807" (at 279.400 241.300 0) (effects (font (size 1.27 1.27))))(property "Value" "MC1820P" (at 279.400 256.540 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 281.940 248.920 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 281.940 248.920 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "10" (uuid a592f66a-d657-5db7-a44c-07508550a677))(pin "11" (uuid 3786799b-0b8e-5659-8af4-8d066cab8988))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC807") (unit 5)))))
+(symbol (lib_id "Device:R_US") (at 303.530 248.920 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 29c7027b-9a47-5916-adc2-8f58cf00abd1) (property "Reference" "R843" (at 303.530 245.110 90) (effects (font (size 1.27 1.27))))(property "Value" "47" (at 303.530 252.730 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 303.530 248.920 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 303.530 248.920 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 12c12fb5-da42-5391-a052-c2d7ef176d85))(pin "2" (uuid 3336389f-f3b2-54d6-bc00-347dd1acddcf))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R843") (unit 1)))))
+(symbol (lib_id "Device:Lamp") (at 328.930 248.920 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 8be0f0e2-f374-5480-938f-3e62bf6d186a) (property "Reference" "LA806" (at 328.930 245.110 90) (effects (font (size 1.27 1.27))))(property "Value" "LAMP" (at 328.930 252.730 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 328.930 248.920 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 328.930 248.920 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid 59d98757-9fa0-5186-93a0-30a8b6b7dfab))(pin "2" (uuid d5622cb9-c9eb-5ad9-b6f7-539cd2ebfbb5))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "LA806") (unit 1)))))
+(symbol (lib_id "power:+24V") (at 345.440 248.920 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid c63d454d-8379-505a-90b3-76886b8019da) (property "Reference" "#PWR66074" (at 347.980 247.650 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Value" "+24V" (at 345.440 243.840 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 345.440 248.920 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 345.440 248.920 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 92b3b226-0cdf-5530-82ff-482574d2176d))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "#PWR66074") (unit 1)))))
+(symbol (lib_id "74xx:74LS04") (at 281.940 279.400 0) (unit 6) (in_bom yes) (on_board yes) (dnp no) (uuid a767f2ce-4827-5eee-abec-7146b1f03734) (property "Reference" "IC807" (at 279.400 271.780 0) (effects (font (size 1.27 1.27))))(property "Value" "MC1820P" (at 279.400 287.020 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 281.940 279.400 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 281.940 279.400 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "12" (uuid 2a4f24be-180b-58fc-b093-e8e59a8cec65))(pin "13" (uuid d7e9298e-5378-53fe-acde-063d22308b40))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC807") (unit 6)))))
+(symbol (lib_id "Device:R_Potentiometer_US") (at 312.420 274.320 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 34e81925-bcfe-55db-be72-cb32ece1aa6e) (property "Reference" "R841" (at 309.880 273.050 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Value" "10k" (at 309.880 275.590 0) (effects (font (size 1.27 1.27)) (justify right)))(property "Footprint" "" (at 312.420 274.320 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 312.420 274.320 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "1" (uuid 44593867-895d-59b6-b4f2-ac6a19b86c29))(pin "2" (uuid 879f6f32-4178-579e-a72e-700e997885b8))(pin "3" (uuid 4b1ff551-3e1b-5fc2-ba71-13467b8d3b17))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R841") (unit 1)))))
+(symbol (lib_id "Device:R_US") (at 331.470 274.320 90) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 48eed1f2-4b04-5041-ac4a-161bb19b4831) (property "Reference" "R842" (at 331.470 270.510 90) (effects (font (size 1.27 1.27))))(property "Value" "49.9k 1%" (at 331.470 278.130 90) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 331.470 274.320 90) (effects (font (size 1.27 1.27)) (justify right) hide))(property "Datasheet" "" (at 331.470 274.320 90) (effects (font (size 1.27 1.27)) (justify right) hide))(pin "1" (uuid d5efce2a-75c4-5ba8-9c65-ad154630f664))(pin "2" (uuid 358739a2-4f96-5011-a4e3-e58a5bd0e416))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "R842") (unit 1)))))
+(symbol (lib_id "74xx:74LS04") (at 281.940 307.340 0) (unit 4) (in_bom yes) (on_board yes) (dnp no) (uuid 6d01bda2-6c4a-5113-8850-2f16ba0ad636) (property "Reference" "IC807" (at 279.400 299.720 0) (effects (font (size 1.27 1.27))))(property "Value" "MC1820P" (at 279.400 314.960 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 281.940 307.340 0) (effects (font (size 1.27 1.27)) (justify left) hide))(property "Datasheet" "" (at 281.940 307.340 0) (effects (font (size 1.27 1.27)) (justify left) hide))(pin "8" (uuid ab2cdbd0-f313-51e3-9cce-ebb12e16af94))(pin "9" (uuid 499ca07d-ed8b-50f9-b723-b3328b91a734))(instances (project "buchla-237" (path "/022a5a87-a854-558d-83a2-02f8f59c4ee4/0e9f021e-3099-5a74-b5bf-48cabcc47b96" (reference "IC807") (unit 4)))))
+)

@@ -1,0 +1,14 @@
+(kicad_sch (version 20230121) (generator eeschema)
+(uuid d276ad60-3d1d-56f1-88d6-741c9009579f)
+(paper "A4")
+(title_block (title "Buchla 294 Four Channel Filter") (date "2026-12-24") (rev "1") (company "Redrawn from Buchla & Associates original") (comment 1 "Buchla drawing B2940, 11-17-70, revised 5/71") (comment 2 "Scan via fluxmonkey.com"))
+(lib_symbols
+
+)
+(text "ALL SHEETS" (at 20.320 22.860 0) (effects (font (size 2 2) bold) (justify left bottom)) (uuid a1280283-2739-5ac2-8f9e-f6ecb907b8a0))
+(sheet (at 20.320 35.560) (size 76.200 17.780) (stroke (width 0.15) (type solid)) (fill (color 255 255 225 1)) (uuid 5084d4b3-962e-5f9c-b56d-ba0272237b87) (property "Sheetname" "Input, mixer and supply" (at 20.320 34.290 0) (effects (font (size 1.8 1.8) bold) (justify left bottom))) (property "Sheetfile" "main.kicad_sch" (at 20.320 54.610 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "buchla-294" (path "/d276ad60-3d1d-56f1-88d6-741c9009579f" (page "2")))))
+(sheet (at 106.680 35.560) (size 76.200 17.780) (stroke (width 0.15) (type solid)) (fill (color 255 255 225 1)) (uuid 38d29395-608a-5d5b-804a-42756f2d81c5) (property "Sheetname" "Filters at 4 kHz and 1 kHz" (at 106.680 34.290 0) (effects (font (size 1.8 1.8) bold) (justify left bottom))) (property "Sheetfile" "filtA.kicad_sch" (at 106.680 54.610 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "buchla-294" (path "/d276ad60-3d1d-56f1-88d6-741c9009579f" (page "3")))))
+(sheet (at 193.040 35.560) (size 76.200 17.780) (stroke (width 0.15) (type solid)) (fill (color 255 255 225 1)) (uuid eed96afe-db51-5045-8a6c-b92236674e1d) (property "Sheetname" "Filters at 250 Hz" (at 193.040 34.290 0) (effects (font (size 1.8 1.8) bold) (justify left bottom))) (property "Sheetfile" "filtB.kicad_sch" (at 193.040 54.610 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "buchla-294" (path "/d276ad60-3d1d-56f1-88d6-741c9009579f" (page "4")))))
+(text "NOTES\nPart and pin numbers are the original's. J numbers are added.\nThe original gives the compensation parts R43 to R50 and C28 to C35 as \"typical, all stages\". Which number goes with\nwhich stage is chosen here: 1a, 1b, 2a, 2b, 3a, 3b, 4a, 4b.\nThe uA749C has open outputs that can only pull up. Q1 to Q8 are the loads that pull them down.\nBand names: BAND 4 = above 4 kHz, BAND 3 = 1 to 4 kHz, BAND 2 = 250 Hz to 1 kHz, BAND 1 = below 250 Hz." (at 20.320 83.820 0) (effects (font (size 1.6 1.6)) (justify left bottom)) (uuid b892fbd7-4f04-5987-a3a3-13393944c990))
+(sheet_instances (path "/" (page "1")))
+)
